@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Princess Art Studio</string>
+    <string name="draw">Vẽ tranh</string>
+    <string name="color">Tô màu</string>
+    <string name="fashion">Thời trang công chúa</string>
+    <string name="gallery">Bộ sưu tập</string>
+    <string name="parent_area">Khu phụ huynh</string>
+    <string name="parent_hold">Người lớn: giữ 3 giây</string>
+    <string name="back">Quay lại</string>
+    <string name="undo">Hoàn tác</string>
+    <string name="redo">Làm lại</string>
+    <string name="save">Xong</string>
+    <string name="clear">Vẽ lại từ đầu</string>
+    <string name="clear_confirm">Xóa hết bức tranh?</string>
+    <string name="yes">Có</string>
+    <string name="no">Không</string>
+    <string name="not_ready">Sắp có</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Princess Art Studio</string>
+    <string name="draw">Draw</string>
+    <string name="color">Coloring</string>
+    <string name="fashion">Princess Fashion</string>
+    <string name="gallery">My Gallery</string>
+    <string name="parent_area">Parent area</string>
+    <string name="parent_hold">Grown-ups: hold for 3 seconds</string>
+    <string name="back">Back</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="save">Done</string>
+    <string name="clear">Start over</string>
+    <string name="clear_confirm">Erase the whole picture?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="not_ready">Coming soon</string>
+</resources>
