@@ -26,11 +26,11 @@ object ImageCache {
 
     fun get(key: String): Bitmap? = cache.get(key)
 
-    /** Decodes an asset path or an absolute file path (prefix "file:"), downsampled to about [maxPx]. */
+    /** Decodes an asset path or an absolute file path (prefix "file:", optional "#version" suffix to bust the cache), downsampled to about [maxPx]. */
     fun load(context: Context, key: String, maxPx: Int): Bitmap? {
         cache.get(key)?.let { return it }
         val bmp = runCatching {
-            if (key.startsWith("file:")) decodeFile(File(key.removePrefix("file:")), maxPx)
+            if (key.startsWith("file:")) decodeFile(File(key.removePrefix("file:").substringBefore('#')), maxPx)
             else context.assets.open(key).use { BitmapFactory.decodeStream(it) }
         }.getOrNull() ?: return null
         cache.put(key, bmp)

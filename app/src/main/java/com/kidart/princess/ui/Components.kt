@@ -253,11 +253,3 @@ fun Celebration(trigger: Int, modifier: Modifier = Modifier) {
     }
 }
 
-/** Honest placeholder for a screen that is not built yet. */
-@Composable
-fun ComingSoon(onBack: () -> Unit, backLabel: String, text: String) {
-    Column(Modifier.fillMaxSize()) {
-        KidTopBar(onBack, backLabel)
-        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) { Text(text, fontSize = 32.sp, color = Kid.Plum) }
-    }
-}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Banh chung: square sticky rice cake wrapped in dong leaves, tied with bamboo strings -->
+  <path fill="#2E8B57" d="M86,110 L426,110 L426,450 L86,450 Z"/>
+  <path fill="#5DBB63" d="M106,130 L406,130 L406,430 L106,430 Z"/>
+  <path fill="#8FD18A" d="M136,160 L376,160 L376,400 L136,400 Z"/>
+  <path fill="#E8C98A" d="M196,110 L216,110 L216,450 L196,450 Z"/>
+  <path fill="#E8C98A" d="M296,110 L316,110 L316,450 L296,450 Z"/>
+  <path fill="#E8C98A" d="M86,210 L426,210 L426,230 L86,230 Z"/>
+  <path fill="#E8C98A" d="M86,330 L426,330 L426,350 L86,350 Z"/>
+  <path fill="#FF5A5F" d="M226,60 L286,60 L300,96 L256,112 L212,96 Z"/>
+  <path fill="#FFD54A" d="M246,70 L266,70 L262,96 L250,96 Z"/>
+</svg>

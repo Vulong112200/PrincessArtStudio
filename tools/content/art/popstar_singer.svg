@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Original character: "Pop Star" princess with a long lavender braid and a golden microphone. -->
+  <!-- stars -->
+  <path fill="#FFD54A" d="M70,60 L80,86 L108,88 L86,105 L94,132 L70,116 L46,132 L54,105 L32,88 L60,86 Z"/>
+  <path fill="#FFD54A" d="M440,70 L447,88 L466,89 L451,101 L456,120 L440,109 L424,120 L429,101 L414,89 L433,88 Z"/>
+  <path fill="#FF9EC8" d="M452,330 L458,345 L474,346 L462,356 L466,372 L452,363 L438,372 L442,356 L430,346 L446,345 Z"/>
+  <!-- back hair -->
+  <path fill="#8A5AD6" d="M160,160 C150,90 200,52 256,52 C318,52 366,92 354,170 C350,210 340,240 320,262 L192,262 C172,240 162,205 160,160 Z"/>
+  <!-- braid, alternating shades so each twist is its own region -->
+  <ellipse cx="338" cy="250" rx="26" ry="28" fill="#B48CF2"/>
+  <ellipse cx="344" cy="296" rx="25" ry="27" fill="#8A5AD6"/>
+  <ellipse cx="348" cy="340" rx="24" ry="26" fill="#B48CF2"/>
+  <ellipse cx="350" cy="382" rx="22" ry="24" fill="#8A5AD6"/>
+  <ellipse cx="350" cy="420" rx="20" ry="21" fill="#B48CF2"/>
+  <path fill="#FFD54A" d="M334,440 L366,440 L364,454 L336,454 Z"/>
+  <path fill="#8A5AD6" d="M336,454 C326,476 330,492 340,500 C346,488 354,488 360,500 C372,490 372,472 364,454 Z"/>
+  <!-- neck -->
+  <path fill="#FFD9C2" d="M240,236 L272,236 L272,268 L240,268 Z"/>
+  <!-- skirt -->
+  <path fill="#FF7EB6" d="M206,328 L306,328 C326,356 340,382 346,404 C300,418 212,418 166,404 C172,382 186,356 206,328 Z"/>
+  <path fill="#FFFFFF" d="M226,368 L230,378 L241,378 L232,385 L236,396 L226,389 L216,396 L220,385 L211,378 L222,378 Z"/>
+  <path fill="#FFFFFF" d="M290,366 L294,376 L305,376 L296,383 L300,394 L290,387 L280,394 L284,383 L275,376 L286,376 Z"/>
+  <!-- legs -->
+  <path fill="#FFD9C2" d="M226,410 L248,410 L248,446 L226,446 Z"/>
+  <path fill="#FFD9C2" d="M264,410 L286,410 L286,446 L264,446 Z"/>
+  <!-- boots -->
+  <path fill="#FFFFFF" d="M222,440 L252,440 L254,478 C254,486 248,490 238,490 L214,490 C206,490 204,482 212,478 L222,474 Z"/>
+  <path fill="#FFFFFF" d="M260,440 L290,440 L290,474 L300,478 C308,482 306,490 298,490 L274,490 C264,490 258,486 258,478 Z"/>
+  <path fill="#C8A2FF" d="M220,438 L254,438 L254,452 L220,452 Z"/>
+  <path fill="#C8A2FF" d="M258,438 L292,438 L292,452 L258,452 Z"/>
+  <!-- jacket / top -->
+  <path fill="#8E5BD9" d="M210,262 C230,254 282,254 302,262 C312,286 314,310 308,332 L204,332 C198,310 200,286 210,262 Z"/>
+  <path fill="#FFD54A" d="M204,322 L308,322 L308,334 L204,334 Z"/>
+  <path fill="#FFFFFF" d="M240,262 L272,262 L262,300 L250,300 Z"/>
+  <path fill="#FF7EB6" d="M256,292 L262,304 L256,316 L250,304 Z"/>
+  <!-- right arm on hip -->
+  <path fill="#8E5BD9" d="M296,266 C318,272 330,288 334,306 L314,312 C310,298 302,290 292,286 Z"/>
+  <path fill="#FFD9C2" d="M314,306 C322,302 334,304 338,312 C336,324 324,330 314,324 Z"/>
+  <!-- left arm raised with the golden microphone -->
+  <path fill="#8E5BD9" d="M214,266 C196,266 182,250 178,232 L198,224 C202,238 210,246 222,250 Z"/>
+  <path fill="#C9A227" d="M150,250 L170,206 L184,212 L166,256 Z"/>
+  <circle cx="180" cy="196" r="22" fill="#FFD54A"/>
+  <path fill="#FFD9C2" d="M172,214 C182,206 198,210 200,222 C198,234 186,238 176,232 C170,228 168,220 172,214 Z"/>
+  <!-- face -->
+  <path fill="#FFD9C2" d="M178,150 C178,96 214,72 256,72 C300,72 334,98 334,150 C334,204 298,240 256,240 C214,240 178,204 178,150 Z"/>
+  <!-- bangs -->
+  <path fill="#B48CF2" d="M176,140 C180,88 220,62 260,62 C304,62 338,92 336,140 C318,120 300,104 284,100 C280,116 266,126 248,126 C232,126 216,118 210,104 C196,112 186,124 176,140 Z"/>
+  <!-- star hair clip -->
+  <path fill="#FFD54A" d="M304,84 L311,100 L328,101 L315,112 L319,129 L304,120 L289,129 L293,112 L280,101 L297,100 Z"/>
+  <!-- eyes, blush, smile -->
+  <ellipse cx="226" cy="164" rx="15" ry="20" fill="#3B2A4F"/>
+  <ellipse cx="288" cy="164" rx="15" ry="20" fill="#3B2A4F"/>
+  <circle cx="221" cy="156" r="6" fill="#FFFFFF"/>
+  <circle cx="283" cy="156" r="6" fill="#FFFFFF"/>
+  <ellipse cx="206" cy="196" rx="15" ry="9" fill="#FFB3C7"/>
+  <ellipse cx="308" cy="196" rx="15" ry="9" fill="#FFB3C7"/>
+  <path fill="#C2415E" d="M240,200 C250,214 266,214 274,200 C266,204 250,204 240,200 Z"/>
+</svg>

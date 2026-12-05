@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Den ong sao: five-pointed star lantern for the Mid-Autumn Festival -->
+  <path fill="#8B5A2B" d="M330,40 L346,46 L280,190 L266,184 Z"/>
+  <path fill="#E53935" d="M256,120 L292,214 L392,218 L314,280 L342,378 L256,322 L170,378 L198,280 L120,218 L220,214 Z"/>
+  <path fill="#FFD54A" d="M256,170 L276,226 L334,228 L288,264 L304,320 L256,288 L208,320 L224,264 L178,228 L236,226 Z"/>
+  <path fill="#FFF3B0" d="M256,214 L264,238 L288,238 L268,252 L276,276 L256,262 L236,276 L244,252 L224,238 L248,238 Z"/>
+  <path fill="#FFD54A" d="M120,218 L96,250 L110,300 L124,252 Z"/>
+  <path fill="#FFD54A" d="M392,218 L416,250 L402,300 L388,252 Z"/>
+  <path fill="#FF8A65" d="M170,378 L150,420 L170,470 L182,418 Z"/>
+  <path fill="#FF8A65" d="M342,378 L362,420 L342,470 L330,418 Z"/>
+</svg>

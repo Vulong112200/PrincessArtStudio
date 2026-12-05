@@ -1,0 +1,214 @@
+theme,id,src,use,vi,en,fact_vi,fact_en
+princess,princess,noto:1f478,page+sticker,Công chúa,Princess,Công chúa đội vương miện lấp lánh.,A princess wears a sparkly crown.
+princess,castle,noto:1f3f0,page+sticker,Lâu đài,Castle,Lâu đài có những tháp cao chạm mây.,A castle has tall towers.
+princess,crown,noto:1f451,page+sticker,Vương miện,Crown,Vương miện được gắn nhiều viên đá quý.,A crown has shiny jewels.
+princess,ring,noto:1f48d,page+sticker,Chiếc nhẫn,Ring,Nhẫn đeo trên ngón tay.,We wear a ring on a finger.
+princess,dress,noto:1f457,page+sticker,Chiếc váy,Dress,Váy công chúa xòe rộng khi xoay tròn.,A princess dress twirls round and round.
+princess,shoe,noto:1f460,page+sticker,Giày cao gót,High heel,Giày cao gót giúp mình cao hơn một chút.,High heels make you a little taller.
+princess,frog,noto:1f438,page+sticker,Hoàng tử ếch,Frog Prince,Ếch nhảy rất xa và kêu ộp ộp.,Frogs jump far and say ribbit.
+princess,pumpkin,noto:1f383,page+sticker,Quả bí ngô,Pumpkin,Bí ngô to tròn và có màu cam.,A pumpkin is big round and orange.
+princess,gem,noto:1f48e,page+sticker,Viên kim cương,Diamond,Kim cương lấp lánh dưới ánh sáng.,A diamond sparkles in the light.
+princess,swan,noto:1f9a2,page+sticker,Thiên nga,Swan,Thiên nga bơi thật nhẹ nhàng trên hồ.,A swan glides softly on the lake.
+princess,ribbon,noto:1f380,page+sticker,Nơ xinh,Ribbon,Nơ được thắt từ một dải ruy băng.,A bow is tied from a ribbon.
+princess,purse,noto:1f45b,page+sticker,Ví nhỏ,Purse,Ví nhỏ để đựng đồ xinh xắn.,A purse holds little treasures.
+princess,teapot,noto:1fad6,page+sticker,Ấm trà,Teapot,Công chúa mời bạn bè uống trà.,The princess has a tea party with friends.
+princess,mirror,noto:1fa9e,page+sticker,Chiếc gương,Mirror,Soi gương thấy mình đang cười.,In the mirror you can see your smile.
+princess,scene_castle,scene:castle,page,Lâu đài cổ tích,Fairy-tale Castle,Ngày xửa ngày xưa có một tòa lâu đài.,Once upon a time there was a castle.
+magic,unicorn,noto:1f984,page+sticker,Kỳ lân,Unicorn,Kỳ lân có một chiếc sừng trên trán.,A unicorn has one horn on its head.
+magic,fairy,noto:1f9da_200d_2640,page+sticker,Nàng tiên,Fairy,Nàng tiên có đôi cánh mỏng như cánh bướm.,A fairy has wings like a butterfly.
+magic,rainbow,noto:1f308,page+sticker,Cầu vồng,Rainbow,Cầu vồng có bảy màu sau cơn mưa.,A rainbow has seven colors after the rain.
+magic,wand,noto:1fa84,page+sticker,Đũa phép,Magic wand,Vẫy đũa phép và nói: Biến!,Wave the magic wand and say: Abracadabra!
+magic,mushroom,noto:1f344,page+sticker,Cây nấm,Mushroom,Nấm mọc trong rừng sau mưa.,Mushrooms grow in the forest after rain.
+magic,crystal,noto:1f52e,page+sticker,Quả cầu pha lê,Crystal ball,Quả cầu pha lê trong suốt và tròn xoe.,A crystal ball is clear and round.
+magic,dragon,noto:1f409,page+sticker,Chú rồng,Dragon,Rồng là con vật trong truyện cổ tích.,Dragons live in fairy tales.
+magic,glowstar,noto:1f31f,page+sticker,Ngôi sao lấp lánh,Glowing star,Ngôi sao tỏa sáng trên bầu trời đêm.,Stars shine in the night sky.
+magic,wing,noto:1fabd,page+sticker,Đôi cánh,Wing,Chim dùng cánh để bay.,Birds use wings to fly.
+magic,bubbles,noto:1fae7,page+sticker,Bong bóng,Bubbles,Bong bóng xà phòng bay lơ lửng.,Soap bubbles float in the air.
+magic,sparkles,noto:2728,sticker,Lấp lánh,Sparkles,,
+magic,genie,noto:1f9de_200d_2640,page+sticker,Thần đèn,Genie,Thần đèn sống trong cây đèn thần.,A genie lives in a magic lamp.
+magic,scene_unicorn,scene:unicorn,page,Xứ sở kỳ lân,Unicorn Land,Kỳ lân thích chạy trên cầu vồng.,Unicorns love to run on rainbows.
+popstar,singer,art:popstar_singer.svg,page,Ngôi sao ca nhạc,Pop Star,Cô ca sĩ hát thật to trên sân khấu.,The singer sings loudly on the stage.
+popstar,mic,noto:1f3a4,page+sticker,Micro,Microphone,Micro giúp giọng hát to hơn.,A microphone makes your voice louder.
+popstar,guitar,noto:1f3b8,page+sticker,Đàn ghi-ta,Guitar,Đàn ghi-ta có sáu dây.,A guitar has six strings.
+popstar,piano,noto:1f3b9,page+sticker,Đàn piano,Piano,Đàn piano có phím đen và phím trắng.,A piano has black and white keys.
+popstar,drum,noto:1f941,page+sticker,Cái trống,Drum,Gõ trống kêu tùng tùng.,A drum goes boom boom.
+popstar,headphones,noto:1f3a7,page+sticker,Tai nghe,Headphones,Đeo tai nghe để nghe nhạc.,Wear headphones to listen to music.
+popstar,note,noto:1f3b5,page+sticker,Nốt nhạc,Music note,Nốt nhạc ghi lại bài hát.,Music notes write down a song.
+popstar,trumpet,noto:1f3ba,page+sticker,Kèn trumpet,Trumpet,Thổi kèn kêu tò te tí te.,A trumpet goes toot toot.
+popstar,violin,noto:1f3bb,page+sticker,Đàn vi-ô-lông,Violin,Đàn vi-ô-lông được kéo bằng cây vĩ.,A violin is played with a bow.
+popstar,dancer,noto:1f483,page+sticker,Cô vũ công,Dancer,Nhảy múa theo điệu nhạc thật vui.,Dancing to music is fun.
+popstar,discoball,noto:1faa9,page+sticker,Quả cầu disco,Mirror ball,Quả cầu disco làm ánh sáng nhảy múa.,A mirror ball makes the lights dance.
+popstar,maracas,noto:1fa87,page+sticker,Trống lắc,Maracas,Lắc lắc nghe sột soạt.,Shake them to go shaka shaka.
+popstar,star,noto:2b50,page+sticker,Ngôi sao,Star,Ngôi sao có năm cánh.,A star has five points.
+popstar,scene_stage,scene:stage,page,Sân khấu ca nhạc,Concert Stage,Mọi người vỗ tay khi ca sĩ hát xong.,Everyone claps when the song ends.
+ocean,mermaid,noto:1f9dc_200d_2640,page+sticker,Nàng tiên cá,Mermaid,Nàng tiên cá có đuôi giống đuôi cá.,A mermaid has a tail like a fish.
+ocean,tropicalfish,noto:1f420,page+sticker,Cá nhiệt đới,Tropical fish,Cá nhiệt đới có nhiều màu sắc.,Tropical fish are very colorful.
+ocean,fish,noto:1f41f,page+sticker,Con cá,Fish,Cá thở dưới nước bằng mang.,Fish breathe underwater with gills.
+ocean,dolphin,noto:1f42c,page+sticker,Cá heo,Dolphin,Cá heo rất thông minh và thích nhảy.,Dolphins are smart and love to jump.
+ocean,whale,noto:1f433,page+sticker,Cá voi,Whale,Cá voi xanh là con vật lớn nhất.,The blue whale is the biggest animal.
+ocean,octopus,noto:1f419,page+sticker,Bạch tuộc,Octopus,Bạch tuộc có tám cái chân.,An octopus has eight arms.
+ocean,crab,noto:1f980,page+sticker,Con cua,Crab,Cua bò ngang.,A crab walks sideways.
+ocean,turtle,noto:1f422,page+sticker,Con rùa,Turtle,Rùa mang nhà trên lưng.,A turtle carries its home on its back.
+ocean,shell,noto:1f41a,page+sticker,Vỏ ốc,Shell,Áp vỏ ốc vào tai nghe tiếng biển.,Hold a shell to your ear to hear the sea.
+ocean,shark,noto:1f988,page+sticker,Cá mập,Shark,Cá mập có rất nhiều răng.,A shark has lots of teeth.
+ocean,seal,noto:1f9ad,page+sticker,Hải cẩu,Seal,Hải cẩu bơi giỏi và thích nằm phơi nắng.,Seals swim well and love to sunbathe.
+ocean,coral,noto:1fab8,page+sticker,San hô,Coral,San hô là nhà của nhiều loài cá.,Coral is home to many fish.
+ocean,lobster,noto:1f99e,page+sticker,Tôm hùm,Lobster,Tôm hùm có hai cái càng to.,A lobster has two big claws.
+ocean,blowfish,noto:1f421,page+sticker,Cá nóc,Blowfish,Cá nóc phồng lên tròn như quả bóng.,A blowfish puffs up like a ball.
+ocean,jellyfish,noto:1fabc,page+sticker,Con sứa,Jellyfish,Sứa trong suốt như thạch.,A jellyfish is see-through like jelly.
+ocean,scene_sea,scene:sea,page,Đáy biển,Under the Sea,Dưới biển có rất nhiều bạn cá.,Many fish friends live under the sea.
+pets,cat,noto:1f431,page+sticker,Con mèo,Cat,Mèo kêu meo meo.,A cat says meow.
+pets,dog,noto:1f436,page+sticker,Con chó,Dog,Chó sủa gâu gâu.,A dog says woof woof.
+pets,rabbit,noto:1f430,page+sticker,Con thỏ,Rabbit,Thỏ có đôi tai dài và thích ăn cà rốt.,A rabbit has long ears and loves carrots.
+pets,hamster,noto:1f439,page+sticker,Chuột hamster,Hamster,Hamster nhét đầy thức ăn vào má.,A hamster stuffs food in its cheeks.
+pets,parrot,noto:1f99c,page+sticker,Con vẹt,Parrot,Vẹt có thể bắt chước tiếng người.,A parrot can copy what people say.
+pets,catbody,noto:1f408,page+sticker,Mèo con,Kitty,Mèo thích nằm sưởi nắng.,Cats love to nap in the sun.
+pets,dogbody,noto:1f415,page+sticker,Cún con,Puppy,Cún con thích chơi ném bóng.,Puppies love to play fetch.
+pets,mouse,noto:1f401,page+sticker,Con chuột,Mouse,Chuột kêu chít chít.,A mouse says squeak.
+pets,bunny,noto:1f407,page+sticker,Thỏ trắng,Bunny,Thỏ nhảy lò cò rất nhanh.,A bunny hops very fast.
+pets,paw,noto:1f43e,page+sticker,Dấu chân,Paw prints,Dấu chân của mèo và chó.,Paw prints of cats and dogs.
+pets,bone,noto:1f9b4,page+sticker,Khúc xương,Bone,Cún thích gặm xương.,Puppies love to chew bones.
+pets,goldfish,noto:1f41f,sticker,Cá vàng,Goldfish,,
+pets,scene_pets,scene:pets,page,Nhà của thú cưng,Pet House,Chăm sóc thú cưng mỗi ngày nhé.,Take care of your pets every day.
+farm,cow,noto:1f42e,page+sticker,Con bò,Cow,Bò cho chúng ta sữa.,Cows give us milk.
+farm,pig,noto:1f437,page+sticker,Con heo,Pig,Heo kêu ụt ịt.,A pig says oink oink.
+farm,chicken,noto:1f414,page+sticker,Con gà,Chicken,Gà mái đẻ trứng.,Hens lay eggs.
+farm,chick,noto:1f424,page+sticker,Gà con,Chick,Gà con kêu chíp chíp.,A chick says cheep cheep.
+farm,duck,noto:1f986,page+sticker,Con vịt,Duck,Vịt kêu cạp cạp và bơi giỏi.,A duck says quack and swims well.
+farm,horse,noto:1f434,page+sticker,Con ngựa,Horse,Ngựa chạy rất nhanh.,A horse runs very fast.
+farm,sheep,noto:1f411,page+sticker,Con cừu,Sheep,Lông cừu dùng để làm áo len.,Sheep wool makes warm sweaters.
+farm,goat,noto:1f410,page+sticker,Con dê,Goat,Dê kêu be be.,A goat says baa.
+farm,tractor,noto:1f69c,page+sticker,Máy cày,Tractor,Máy cày giúp làm ruộng.,A tractor helps on the farm.
+farm,corn,noto:1f33d,page+sticker,Bắp ngô,Corn,Bắp ngô có nhiều hạt vàng.,Corn has many yellow kernels.
+farm,rooster,noto:1f413,page+sticker,Gà trống,Rooster,Gà trống gáy ò ó o vào buổi sáng.,A rooster crows in the morning.
+farm,egg,noto:1f95a,page+sticker,Quả trứng,Egg,Gà con nở ra từ quả trứng.,A chick hatches from an egg.
+farm,hatching,noto:1f423,page+sticker,Gà con nở,Hatching chick,Gà con mổ vỏ trứng để chui ra.,A chick pecks its way out of the egg.
+farm,scene_farm,scene:farm,page,Nông trại vui vẻ,Happy Farm,Ở nông trại có rất nhiều con vật.,A farm has lots of animals.
+jungle,lion,noto:1f981,page+sticker,Con sư tử,Lion,Sư tử là chúa sơn lâm.,The lion is the king of the jungle.
+jungle,elephant,noto:1f418,page+sticker,Con voi,Elephant,Voi có cái vòi thật dài.,An elephant has a long trunk.
+jungle,giraffe,noto:1f992,page+sticker,Hươu cao cổ,Giraffe,Hươu cao cổ có cái cổ rất dài.,A giraffe has a very long neck.
+jungle,monkey,noto:1f435,page+sticker,Con khỉ,Monkey,Khỉ thích ăn chuối và leo cây.,Monkeys love bananas and climbing trees.
+jungle,zebra,noto:1f993,page+sticker,Ngựa vằn,Zebra,Ngựa vằn có sọc đen trắng.,A zebra has black and white stripes.
+jungle,panda,noto:1f43c,page+sticker,Gấu trúc,Panda,Gấu trúc thích ăn tre.,Pandas love to eat bamboo.
+jungle,tiger,noto:1f42f,page+sticker,Con hổ,Tiger,Hổ có bộ lông vằn màu cam.,A tiger has orange stripes.
+jungle,hippo,noto:1f99b,page+sticker,Hà mã,Hippo,Hà mã thích ngâm mình dưới nước.,Hippos love to soak in water.
+jungle,koala,noto:1f428,page+sticker,Gấu túi,Koala,Gấu túi ôm cây ngủ cả ngày.,Koalas hug trees and sleep all day.
+jungle,kangaroo,noto:1f998,page+sticker,Chuột túi,Kangaroo,Chuột túi mang con trong túi.,A kangaroo carries its baby in a pouch.
+jungle,crocodile,noto:1f40a,page+sticker,Cá sấu,Crocodile,Cá sấu có cái miệng rất to.,A crocodile has a very big mouth.
+jungle,bear,noto:1f43b,page+sticker,Con gấu,Bear,Gấu thích ăn mật ong.,Bears love honey.
+jungle,sloth,noto:1f9a5,page+sticker,Con lười,Sloth,Con lười di chuyển rất chậm.,A sloth moves very slowly.
+jungle,scene_jungle,scene:jungle,page,Khu rừng xanh,Green Jungle,Rừng xanh là nhà của nhiều con vật.,The jungle is home to many animals.
+garden,tulip,noto:1f337,page+sticker,Hoa tulip,Tulip,Hoa tulip nở vào mùa xuân.,Tulips bloom in spring.
+garden,sunflower,noto:1f33b,page+sticker,Hoa hướng dương,Sunflower,Hoa hướng dương quay theo mặt trời.,Sunflowers turn to face the sun.
+garden,butterfly,noto:1f98b,page+sticker,Bươm bướm,Butterfly,Bướm từng là một chú sâu nhỏ.,A butterfly was once a little caterpillar.
+garden,ladybug,noto:1f41e,page+sticker,Bọ rùa,Ladybug,Bọ rùa có những chấm đen.,A ladybug has black spots.
+garden,bee,noto:1f41d,page+sticker,Con ong,Bee,Ong làm ra mật ngọt.,Bees make sweet honey.
+garden,snail,noto:1f40c,page+sticker,Ốc sên,Snail,Ốc sên bò rất chậm.,A snail crawls very slowly.
+garden,rose,noto:1f339,page+sticker,Hoa hồng,Rose,Hoa hồng thơm nhưng có gai.,Roses smell nice but have thorns.
+garden,blossom,noto:1f338,page+sticker,Hoa anh đào,Cherry blossom,Hoa anh đào có màu hồng nhạt.,Cherry blossoms are light pink.
+garden,daisy,noto:1f33c,page+sticker,Hoa cúc,Daisy,Hoa cúc có nhụy vàng ở giữa.,A daisy has a yellow middle.
+garden,caterpillar,noto:1f41b,page+sticker,Con sâu,Caterpillar,Sâu ăn lá cây rất nhiều.,Caterpillars eat lots of leaves.
+garden,hyacinth,noto:1fabb,page+sticker,Hoa lục bình,Hyacinth,Hoa có màu tím rất đẹp.,This flower is a lovely purple.
+garden,clover,noto:1f340,page+sticker,Cỏ bốn lá,Four-leaf clover,Cỏ bốn lá mang lại may mắn.,A four-leaf clover brings good luck.
+garden,hibiscus,noto:1f33a,page+sticker,Hoa dâm bụt,Hibiscus,Hoa dâm bụt có năm cánh.,A hibiscus has five petals.
+garden,plant,noto:1fab4,page+sticker,Chậu cây,Potted plant,Cây cần nước và ánh nắng.,Plants need water and sunshine.
+garden,bird,noto:1f426,page+sticker,Chú chim,Bird,Chim hót líu lo trên cành.,Birds sing on the branches.
+garden,scene_garden,scene:garden,page,Khu vườn xinh,Pretty Garden,Ong và bướm thích hoa trong vườn.,Bees and butterflies love garden flowers.
+sweets,cupcake,noto:1f9c1,page+sticker,Bánh cupcake,Cupcake,Bánh cupcake có kem ở trên.,A cupcake has frosting on top.
+sweets,icecream,noto:1f366,page+sticker,Cây kem,Ice cream,Kem lạnh và ngọt.,Ice cream is cold and sweet.
+sweets,donut,noto:1f369,page+sticker,Bánh donut,Donut,Bánh donut có lỗ ở giữa.,A donut has a hole in the middle.
+sweets,lollipop,noto:1f36d,page+sticker,Kẹo mút,Lollipop,Kẹo mút có que cầm.,A lollipop has a stick.
+sweets,cake,noto:1f382,page+sticker,Bánh sinh nhật,Birthday cake,Thổi nến và ước một điều nhé.,Blow the candles and make a wish.
+sweets,shortcake,noto:1f370,page+sticker,Bánh kem dâu,Shortcake,Bánh kem có dâu tây ở trên.,This cake has a strawberry on top.
+sweets,cookie,noto:1f36a,page+sticker,Bánh quy,Cookie,Bánh quy giòn tan.,Cookies are crunchy.
+sweets,chocolate,noto:1f36b,page+sticker,Sô-cô-la,Chocolate,Sô-cô-la làm từ hạt ca cao.,Chocolate is made from cocoa beans.
+sweets,candy,noto:1f36c,page+sticker,Viên kẹo,Candy,Ăn kẹo xong nhớ đánh răng nhé.,Brush your teeth after candy.
+sweets,pancakes,noto:1f95e,page+sticker,Bánh kếp,Pancakes,Bánh kếp ăn với mật ong.,Pancakes taste great with honey.
+sweets,shavedice,noto:1f367,page+sticker,Đá bào,Shaved ice,Đá bào mát lạnh ngày hè.,Shaved ice is cool on hot days.
+sweets,pudding,noto:1f36e,page+sticker,Bánh flan,Custard,Bánh flan mềm và rung rinh.,Custard is soft and wobbly.
+sweets,croissant,noto:1f950,page+sticker,Bánh sừng bò,Croissant,Bánh sừng bò cong như mặt trăng.,A croissant is curved like the moon.
+sweets,waffle,noto:1f9c7,page+sticker,Bánh tổ ong,Waffle,Bánh có ô vuông như tổ ong.,A waffle has little squares.
+sweets,scene_party,scene:sweets,page,Tiệc bánh ngọt,Sweet Party,Tiệc nào cũng có bánh ngọt.,Every party needs sweets.
+fruits,apple,noto:1f34e,page+sticker,Quả táo,Apple,Táo có màu đỏ hoặc xanh.,Apples can be red or green.
+fruits,strawberry,noto:1f353,page+sticker,Quả dâu tây,Strawberry,Dâu tây có hạt ở bên ngoài.,A strawberry has seeds on the outside.
+fruits,watermelon,noto:1f349,page+sticker,Dưa hấu,Watermelon,Ruột dưa hấu đỏ và ngọt mát.,Watermelon is red and juicy inside.
+fruits,banana,noto:1f34c,page+sticker,Quả chuối,Banana,Chuối chín có màu vàng.,A ripe banana is yellow.
+fruits,carrot,noto:1f955,page+sticker,Củ cà rốt,Carrot,Cà rốt tốt cho đôi mắt.,Carrots are good for your eyes.
+fruits,tomato,noto:1f345,page+sticker,Quả cà chua,Tomato,Cà chua chín có màu đỏ.,A ripe tomato is red.
+fruits,grapes,noto:1f347,page+sticker,Chùm nho,Grapes,Nho mọc thành chùm.,Grapes grow in bunches.
+fruits,orange,noto:1f34a,page+sticker,Quả cam,Orange,Cam có nhiều vitamin C.,Oranges have lots of vitamin C.
+fruits,pineapple,noto:1f34d,page+sticker,Quả dứa,Pineapple,Quả dứa có vương miện bằng lá.,A pineapple has a crown of leaves.
+fruits,avocado,noto:1f951,page+sticker,Quả bơ,Avocado,Quả bơ có hạt to ở giữa.,An avocado has a big seed inside.
+fruits,cherries,noto:1f352,page+sticker,Quả anh đào,Cherries,Anh đào thường đi thành cặp.,Cherries often come in pairs.
+fruits,pear,noto:1f350,page+sticker,Quả lê,Pear,Quả lê giòn và mọng nước.,A pear is crunchy and juicy.
+fruits,broccoli,noto:1f966,page+sticker,Bông cải xanh,Broccoli,Bông cải xanh giống cái cây nhỏ.,Broccoli looks like a tiny tree.
+fruits,peach,noto:1f351,page+sticker,Quả đào,Peach,Vỏ quả đào mịn như nhung.,A peach has fuzzy skin.
+fruits,mango,noto:1f96d,page+sticker,Quả xoài,Mango,Xoài chín vàng và rất thơm.,A ripe mango is yellow and sweet.
+fruits,scene_fruits,scene:fruits,page,Giỏ trái cây,Fruit Basket,Ăn trái cây mỗi ngày cho khỏe nhé.,Eat fruit every day to stay healthy.
+space,sun,noto:2600,page+sticker,Mặt trời,Sun,Mặt trời cho chúng ta ánh sáng.,The sun gives us light.
+space,moon,noto:1f319,page+sticker,Mặt trăng,Moon,Mặt trăng sáng vào ban đêm.,The moon shines at night.
+space,rocket,noto:1f680,page+sticker,Tên lửa,Rocket,Tên lửa bay lên vũ trụ.,A rocket flies to space.
+space,planet,noto:1fa90,page+sticker,Hành tinh,Planet,Sao Thổ có vành đai xung quanh.,Saturn has rings around it.
+space,cloud,noto:2601,page+sticker,Đám mây,Cloud,Mây được làm từ những giọt nước nhỏ.,Clouds are made of tiny water drops.
+space,suncloud,noto:26c5,page+sticker,Mây và nắng,Sun and cloud,Mặt trời trốn sau đám mây.,The sun hides behind a cloud.
+space,rain,noto:1f327,page+sticker,Mưa,Rain,Mưa giúp cây cối lớn lên.,Rain helps plants grow.
+space,snowflake,noto:2744,page+sticker,Bông tuyết,Snowflake,Bông tuyết có sáu cánh.,A snowflake has six points.
+space,earth,noto:1f30d,page+sticker,Trái Đất,Earth,Trái Đất là nhà của chúng ta.,Earth is our home.
+space,astronaut,noto:1f469_200d_1f680,page+sticker,Phi hành gia,Astronaut,Phi hành gia bay vào vũ trụ.,Astronauts travel to space.
+space,ufo,noto:1f6f8,page+sticker,Đĩa bay,Flying saucer,Đĩa bay chỉ có trong truyện.,Flying saucers are from stories.
+space,shootingstar,noto:1f320,page+sticker,Sao băng,Shooting star,Thấy sao băng thì ước một điều.,Make a wish on a shooting star.
+space,comet,noto:2604,page+sticker,Sao chổi,Comet,Sao chổi có cái đuôi sáng.,A comet has a bright tail.
+space,telescope,noto:1f52d,page+sticker,Kính thiên văn,Telescope,Kính thiên văn giúp nhìn các vì sao.,A telescope helps us see the stars.
+space,sunface,noto:1f31e,page+sticker,Ông mặt trời,Smiling sun,Ông mặt trời mọc ở đằng đông.,The sun rises in the east.
+space,scene_space,scene:space,page,Vũ trụ bao la,Outer Space,Vũ trụ có rất nhiều ngôi sao.,Space has countless stars.
+vehicles,car,noto:1f697,page+sticker,Ô tô,Car,Ô tô có bốn bánh xe.,A car has four wheels.
+vehicles,bus,noto:1f68c,page+sticker,Xe buýt,Bus,Xe buýt chở được nhiều người.,A bus carries many people.
+vehicles,train,noto:1f682,page+sticker,Tàu hỏa,Train,Tàu hỏa chạy trên đường ray.,A train runs on tracks.
+vehicles,airplane,noto:2708,page+sticker,Máy bay,Airplane,Máy bay bay trên bầu trời.,An airplane flies in the sky.
+vehicles,bicycle,noto:1f6b2,page+sticker,Xe đạp,Bicycle,Xe đạp có hai bánh.,A bicycle has two wheels.
+vehicles,sailboat,noto:26f5,page+sticker,Thuyền buồm,Sailboat,Gió thổi vào buồm cho thuyền đi.,Wind pushes the sail to move the boat.
+vehicles,helicopter,noto:1f681,page+sticker,Trực thăng,Helicopter,Trực thăng có cánh quạt trên nóc.,A helicopter has blades on top.
+vehicles,firetruck,noto:1f692,page+sticker,Xe cứu hỏa,Fire truck,Xe cứu hỏa giúp dập lửa.,A fire truck helps put out fires.
+vehicles,ambulance,noto:1f691,page+sticker,Xe cứu thương,Ambulance,Xe cứu thương chở người bệnh.,An ambulance helps sick people.
+vehicles,police,noto:1f693,page+sticker,Xe cảnh sát,Police car,Cô chú cảnh sát giúp mọi người.,Police officers help people.
+vehicles,scooter,noto:1f6f5,page+sticker,Xe máy,Motor scooter,Xe máy chạy rất nhiều ở Việt Nam.,There are lots of scooters in Vietnam.
+vehicles,speedboat,noto:1f6a4,page+sticker,Ca nô,Speedboat,Ca nô chạy rất nhanh trên nước.,A speedboat zooms across the water.
+vehicles,kickscooter,noto:1f6f4,page+sticker,Xe trượt,Kick scooter,Đẩy chân để xe trượt đi.,Push with your foot to ride it.
+vehicles,taxi,noto:1f695,page+sticker,Xe taxi,Taxi,Taxi đưa mình đi khắp nơi.,A taxi takes you places.
+vehicles,scene_city,scene:city,page,Phố phường,Busy Street,Nhớ đi đúng phần đường nhé.,Always stay safe on the road.
+vietnam,lantern,noto:1f3ee,page+sticker,Đèn lồng,Lantern,Đèn lồng sáng lung linh đêm Trung Thu.,Lanterns glow on Mid-Autumn night.
+vietnam,mooncake,noto:1f96e,page+sticker,Bánh trung thu,Mooncake,Bánh trung thu ăn vào rằm tháng Tám.,We eat mooncakes at Mid-Autumn Festival.
+vietnam,envelope,noto:1f9e7,page+sticker,Bao lì xì,Red envelope,Ngày Tết bé được lì xì.,Kids get red envelopes at Tết.
+vietnam,dragonface,noto:1f432,page+sticker,Đầu rồng,Dragon,Múa rồng vào dịp lễ hội.,Dragon dances happen at festivals.
+vietnam,pho,noto:1f35c,page+sticker,Tô phở,Pho,Phở là món ăn nổi tiếng của Việt Nam.,Pho is a famous Vietnamese dish.
+vietnam,rice,noto:1f35a,page+sticker,Bát cơm,Bowl of rice,Người Việt ăn cơm mỗi ngày.,Vietnamese people eat rice every day.
+vietnam,chopsticks,noto:1f962,sticker,Đôi đũa,Chopsticks,,
+vietnam,tea,noto:1f375,page+sticker,Tách trà,Tea,Ông bà thích uống trà.,Grandparents love to drink tea.
+vietnam,lotus,noto:1fab7,page+sticker,Hoa sen,Lotus,Hoa sen mọc trong đầm nước.,Lotus flowers grow in ponds.
+vietnam,buffalo,noto:1f403,page+sticker,Con trâu,Water buffalo,Trâu giúp bác nông dân cày ruộng.,Buffalo help farmers plow the fields.
+vietnam,riceplant,noto:1f33e,page+sticker,Cây lúa,Rice plant,Hạt gạo đến từ cây lúa.,Rice grains come from the rice plant.
+vietnam,canoe,noto:1f6f6,page+sticker,Chiếc thuyền,Canoe,Thuyền đi trên sông.,A boat goes along the river.
+vietnam,aodai,art:aodai.svg,page,Áo dài,Ao dai,Áo dài là trang phục truyền thống của Việt Nam.,The ao dai is a traditional Vietnamese dress.
+vietnam,banhchung,art:banhchung.svg,page,Bánh chưng,Banh chung,Bánh chưng hình vuông gói bằng lá dong.,Banh chung is a square cake wrapped in leaves.
+vietnam,starlantern,art:starlantern.svg,page,Đèn ông sao,Star lantern,Đèn ông sao có năm cánh.,The star lantern has five points.
+vietnam,nonla,art:nonla.svg,page,Nón lá,Conical hat,Nón lá che nắng che mưa.,The conical hat keeps off sun and rain.
+vietnam,scene_trungthu,scene:trungthu,page,Đêm Trung Thu,Mid-Autumn Night,Trung Thu bé rước đèn ngắm trăng.,At Mid-Autumn kids carry lanterns under the moon.
+happydays,gift,noto:1f381,page+sticker,Hộp quà,Gift,Mở quà thật là vui.,Opening gifts is fun.
+happydays,balloon,noto:1f388,page+sticker,Bóng bay,Balloon,Bóng bay bay lên cao.,Balloons float up high.
+happydays,tree,noto:1f384,page+sticker,Cây thông Noel,Christmas tree,Cây thông được trang trí đèn và quà.,The tree has lights and presents.
+happydays,snowman,noto:26c4,page+sticker,Người tuyết,Snowman,Người tuyết có mũi bằng cà rốt.,A snowman has a carrot nose.
+happydays,santa,noto:1f385,page+sticker,Ông già Noel,Santa Claus,Ông già Noel mang quà cho bé.,Santa brings presents for kids.
+happydays,reindeer,noto:1f98c,page+sticker,Tuần lộc,Reindeer,Tuần lộc kéo xe trượt tuyết.,Reindeer pull the sleigh.
+happydays,party,noto:1f389,page+sticker,Pháo giấy,Party popper,Bùm! Pháo giấy bay tung tóe.,Pop! Confetti flies everywhere.
+happydays,bell,noto:1f514,page+sticker,Cái chuông,Bell,Chuông kêu leng keng.,A bell goes ding dong.
+happydays,teddy,noto:1f9f8,page+sticker,Gấu bông,Teddy bear,Gấu bông ôm thật êm.,A teddy bear is soft to hug.
+happydays,kite,noto:1fa81,page+sticker,Con diều,Kite,Diều bay cao khi có gió.,A kite flies high in the wind.
+happydays,carousel,noto:1f3a0,page+sticker,Đu quay ngựa gỗ,Carousel,Ngựa gỗ quay tròn theo điệu nhạc.,Carousel horses go round to music.
+happydays,ferris,noto:1f3a1,page+sticker,Vòng đu quay,Ferris wheel,Ngồi trên cao nhìn thấy cả thành phố.,From the top you can see the whole city.
+happydays,socks,noto:1f9e6,page+sticker,Đôi tất,Socks,Tất giữ ấm đôi chân.,Socks keep your feet warm.
+happydays,scene_birthday,scene:birthday,page,Tiệc sinh nhật,Birthday Party,Chúc mừng sinh nhật bé!,Happy birthday to you!
+popstar,heart,noto:2764,page+sticker,Trái tim,Heart,Trái tim là biểu tượng của tình yêu.,A heart means love.
+popstar,pinkheart,noto:1f496,sticker,Trái tim lấp lánh,Sparkling heart,,
+fruits,chili,noto:1f336,page+sticker,Quả ớt,Chili pepper,Ớt ăn rất cay.,Chili peppers taste very hot.
+princess,boots,noto:1f462,page+sticker,Đôi ủng,Boots,Đi ủng để lội nước mưa.,Wear boots to splash in puddles.
+happydays,yoyo,noto:1fa80,page+sticker,Con yo-yo,Yo-yo,Yo-yo lăn lên lăn xuống theo sợi dây.,A yo-yo rolls up and down its string.

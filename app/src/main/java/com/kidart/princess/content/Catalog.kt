@@ -23,8 +23,10 @@ data class Background(val id: String, val vi: String, val en: String) {
 }
 
 /** One tracing card: big glyph mask + picture word. */
-data class TraceCard(val set: String, val id: String, val glyph: String, val wordVi: String, val wordEn: String, val picture: String) {
+data class TraceCard(val set: String, val id: String, val glyph: String, val wordVi: String, val wordEn: String, val picture: String, val count: Int) {
     val mask get() = "tracing/$set/$id.png"
+    val guide get() = "tracing/$set/$id.webp"
+    val pictureKey get() = if (picture.isBlank()) null else "stickers/$picture.webp"
 }
 
 data class LessonInfo(val id: String, val vi: String, val en: String) {
@@ -82,7 +84,8 @@ class Catalog(private val assets: AssetManager) {
         fun parseTracing(p: Properties) = listOf("vi", "en", "num", "shape").flatMap { set ->
             p.getProperty("$set.order", "").split(',').filter { it.isNotBlank() }.map { id ->
                 val k = "$set/$id"
-                TraceCard(set, id, p.getProperty("$k.glyph", id), p.getProperty("$k.vi", ""), p.getProperty("$k.en", ""), p.getProperty("$k.pic", ""))
+                TraceCard(set, id, p.getProperty("$k.glyph", id), p.getProperty("$k.vi", ""), p.getProperty("$k.en", ""),
+                    p.getProperty("$k.pic", ""), p.getProperty("$k.count", "0").toInt())
             }
         }
 

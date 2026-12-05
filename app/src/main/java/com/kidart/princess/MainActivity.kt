@@ -77,7 +77,7 @@ class MainActivity : ComponentActivity() {
         }
         val settings = Settings(this)
         services = AppServices(settings, Speaker(this, settings), Sfx(this, settings))
-        val store = ArtworkStore(File(filesDir, "artworks").apply { mkdirs() })
+        val store = ArtworkStore(File(filesDir, "artworks").apply { mkdirs() }).apply { cleanupIncomplete() }
         val catalog = Catalog(assets)
         setContent {
             PrincessTheme {

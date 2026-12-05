@@ -32,21 +32,21 @@ Quy tắc chất lượng (lint trong unit test + pipeline):
 - Duyệt bằng contact sheet trước khi commit.
 
 ## 4. Sticker & nền
-- `assets/stickers/<theme>/<id>.webp`: 160×160, trong suốt; nhãn trong `assets/stickers/stickers.properties` (`<theme>/<id>.vi`, `.en`).
+- `assets/stickers/<theme>/<id>.webp`: 256×256, trong suốt; nhãn trong `assets/stickers/stickers.properties` (`<theme>/<id>.vi`, `.en`).
 - `assets/backgrounds/<id>.webp`: 1600×1000, WebP lossy q80; nhãn trong `backgrounds.properties`.
 
 ## 5. Tập tô (tracing)
 Sinh từ font OFL: `assets/tracing/<set>/<id>.png` (mask chữ, 8-bit) + `tracing.properties` (`glyph`, `word.vi`, `word.en`, `picture` = id sticker). Bộ: `vi` (29 chữ), `en` (26), `num` (0–10), `shape` (8).
 
 ## 6. SVG tập con (thời trang, bài vẽ từng bước, tranh Claude vẽ)
-- Chỉ `<svg viewBox>` + `<path>`; thuộc tính: `d`, `fill`, `stroke`, `stroke-width`, `class`, `data-*`. Không `transform`, không `<g>` lồng, không gradient (app chỉ đọc màu đặc).
+- Chỉ `<svg viewBox>` + `<path>` (+ `circle/ellipse/rect`); thuộc tính: `d`, `fill`, `stroke`, `stroke-width`, `class`, `data-*`. Không `transform`, không `<g>` lồng, không gradient. Màu `#RGB`, `#RRGGBB` hoặc `#RRGGBBAA` (có độ trong).
 - Tọa độ tuyệt đối trong viewBox.
-- Thời trang `assets/fashion/<slot>/<id>.svg`: slot ∈ `body, hair, dress, shoes, accessory, background`; mỗi path có `data-layer` (hoặc root có `data-layer` mặc định); `class="tint"` = đổi màu theo lựa chọn. Root: `data-vi`, `data-en`. Toàn bộ dùng viewBox `0 0 600 1000` của nhân vật.
-- Thứ tự layer chuẩn: 0 nền, 10 tóc sau, 20 cánh/áo choàng sau, 30 thân, 40 giày, 50 váy, 60 tay/phụ kiện tay, 70 tóc trước, 80 vương miện/nơ, 90 hiệu ứng.
+- Thời trang `assets/fashion/<slot>/<id>.svg`: slot ∈ `body, hair, dress, shoes, accessory, background`; mỗi path có `data-layer` (hoặc root có `data-layer` mặc định); `class="tint"` = đổi màu theo lựa chọn, `class="tint-shade"` = màu đó đậm hơn 20%. Root: `data-vi`, `data-en`, `data-color` (màu mặc định của món đổi màu được). Danh sách và thứ tự món: `fashion/index.properties`. Phụ kiện chọn được nhiều món cùng lúc. Nguồn: `tools/content/fashion.py` (sinh SVG + `build/content/fashion.png` để duyệt). Toàn bộ dùng viewBox `0 0 600 1000` của nhân vật.
+- Thứ tự layer chuẩn: 0 nền, 10 tóc sau, 20 cánh/áo choàng sau, 30 thân, 40 giày, 49 quần (áo dài), 50 váy, 55 tay, 58 tay áo, 60 phụ kiện cầm tay/bím tóc vắt vai, 65 vòng cổ, 70 tóc trước, 75 kính, 80 vương miện/nơ, 90 hiệu ứng.
 - Bài vẽ `assets/lessons/<id>.svg`: path có `data-step="1..n"`; root `data-vi`, `data-en`.
 
 ## 7. Âm thanh
-`assets/sounds/*.ogg`, mono, ≤1 giây, ≤30 KB mỗi file.
+`assets/sounds/*.wav`, mono 22 kHz 16-bit, ≤1 giây, ≤32 KB mỗi file. Do dự án tự tổng hợp bằng `tools/content/sounds.py` (không dùng âm thanh bên thứ ba). WAV để nguyên không nén trong APK nên SoundPool đọc trực tiếp.
 
 ## 8. Thêm nội dung mới
 1. Thêm nguồn vào `tools/content/sources.csv` hoặc vẽ SVG vào `tools/content/art/`.

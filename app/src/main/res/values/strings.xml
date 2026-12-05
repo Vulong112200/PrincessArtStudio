@@ -15,5 +15,21 @@
     <string name="clear_confirm">Erase the whole picture?</string>
     <string name="yes">Yes</string>
     <string name="no">No</string>
-    <string name="not_ready">Coming soon</string>
+    <string name="parent_sound">Sound effects</string>
+    <string name="parent_voice">Read labels aloud (VI then EN)</string>
+    <string name="parent_stars">Stars earned: %1$d</string>
+    <string name="parent_storage">Saved artworks: %1$d · %2$s</string>
+    <string name="parent_works">Artworks</string>
+    <string name="parent_empty">Nothing saved yet.</string>
+    <string name="parent_share">Share</string>
+    <string name="parent_delete">Delete</string>
+    <string name="parent_delete_confirm">Delete this artwork?</string>
+    <string name="parent_delete_all">Delete all artworks</string>
+    <string name="parent_delete_all_confirm">Delete ALL saved artworks? This cannot be undone.</string>
+    <string name="parent_tts_title">Voice for labels</string>
+    <string name="parent_tts_body">Labels are read by the offline text-to-speech on this tablet. If the Vietnamese or English voice is silent, install the voice data in Settings → Text-to-speech (Samsung or Google engine).</string>
+    <string name="parent_tts_open">Open text-to-speech settings</string>
+    <string name="parent_about">About &amp; privacy</string>
+    <string name="parent_privacy">Princess Art Studio works fully offline: no internet permission, no ads, no tracking, no purchases. Artworks stay on this tablet and are only shared when a grown-up taps Share here. The 3-second hold is a simple child lock, not a password.</string>
+    <string name="parent_credits">Credits &amp; licenses</string>
 </resources>

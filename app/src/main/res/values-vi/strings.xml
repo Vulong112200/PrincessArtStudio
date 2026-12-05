@@ -15,5 +15,21 @@
     <string name="clear_confirm">Xóa hết bức tranh?</string>
     <string name="yes">Có</string>
     <string name="no">Không</string>
-    <string name="not_ready">Sắp có</string>
+    <string name="parent_sound">Âm thanh hiệu ứng</string>
+    <string name="parent_voice">Đọc nhãn thành tiếng (Việt rồi Anh)</string>
+    <string name="parent_stars">Số sao bé đã nhận: %1$d</string>
+    <string name="parent_storage">Tác phẩm đã lưu: %1$d · %2$s</string>
+    <string name="parent_works">Tác phẩm</string>
+    <string name="parent_empty">Chưa có tác phẩm nào.</string>
+    <string name="parent_share">Chia sẻ</string>
+    <string name="parent_delete">Xóa</string>
+    <string name="parent_delete_confirm">Xóa tác phẩm này?</string>
+    <string name="parent_delete_all">Xóa tất cả tác phẩm</string>
+    <string name="parent_delete_all_confirm">Xóa TẤT CẢ tác phẩm đã lưu? Không thể khôi phục.</string>
+    <string name="parent_tts_title">Giọng đọc nhãn</string>
+    <string name="parent_tts_body">Nhãn được đọc bằng giọng đọc offline của máy. Nếu không nghe tiếng Việt hoặc tiếng Anh, hãy cài dữ liệu giọng đọc trong Cài đặt → Chuyển văn bản thành giọng nói (Samsung hoặc Google).</string>
+    <string name="parent_tts_open">Mở cài đặt giọng đọc</string>
+    <string name="parent_about">Giới thiệu &amp; quyền riêng tư</string>
+    <string name="parent_privacy">Princess Art Studio chạy hoàn toàn offline: không quyền Internet, không quảng cáo, không theo dõi, không mua hàng. Tác phẩm chỉ lưu trên máy và chỉ được chia sẻ khi người lớn bấm Chia sẻ tại đây. Giữ 3 giây là khóa trẻ em đơn giản, không phải mật khẩu.</string>
+    <string name="parent_credits">Ghi công &amp; giấy phép</string>
 </resources>

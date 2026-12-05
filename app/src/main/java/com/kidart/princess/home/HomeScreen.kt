@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -48,7 +49,8 @@ private class Door(val label: Int, val vi: String, val en: String, val pic: Stri
 
 @Composable
 fun HomeScreen(nav: Nav) {
-    val speaker = LocalServices.current.speaker
+    val services = LocalServices.current
+    val speaker = services.speaker
     val doors = listOf(
         Door(R.string.draw, "Vẽ tranh", "Drawing", "ui/draw.webp", Kid.Sky, Color(0xFFB9E6FF), Screen.DrawMenu),
         Door(R.string.color, "Tô màu", "Coloring", "ui/color.webp", Kid.Pink, Kid.PinkLight, Screen.ColoringMenu()),
@@ -93,6 +95,16 @@ fun HomeScreen(nav: Nav) {
                 }
             }
             Spacer(Modifier.weight(1f))
+        }
+        val stars = remember { services.settings.stars }
+        Row(
+            Modifier.align(Alignment.TopStart).padding(16.dp).shadow(4.dp, RoundedCornerShape(30.dp)).clip(RoundedCornerShape(30.dp))
+                .background(Kid.White).squish({ speaker.speak("Con có $stars ngôi sao", "You have $stars stars") }, "⭐ $stars")
+                .padding(horizontal = 14.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Pic("ui/trophy.webp", Modifier.height(40.dp).aspectRatio(1f))
+            Text(" $stars", fontSize = 28.sp, fontWeight = FontWeight.ExtraBold, color = Kid.Sun)
         }
         ParentGate(stringResource(R.string.parent_hold), { nav.go(Screen.Parent) }, Modifier.align(Alignment.TopEnd).padding(16.dp))
     }

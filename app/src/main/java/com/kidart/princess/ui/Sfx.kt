@@ -4,7 +4,7 @@ import android.content.Context
 import android.media.AudioAttributes
 import android.media.SoundPool
 
-/** Short UI sounds from assets/sounds/<name>.ogg. Missing files are skipped. */
+/** Short UI sounds from assets/sounds/<name>.wav. Missing files are skipped. */
 class Sfx(context: Context, private val settings: Settings) {
     private val pool = SoundPool.Builder()
         .setMaxStreams(4)
@@ -15,8 +15,8 @@ class Sfx(context: Context, private val settings: Settings) {
         ).build()
 
     private val ids: Map<String, Int> = (context.assets.list("sounds") ?: emptyArray())
-        .filter { it.endsWith(".ogg") }
-        .associate { name -> name.removeSuffix(".ogg") to context.assets.openFd("sounds/$name").use { pool.load(it, 1) } }
+        .filter { it.endsWith(".wav") }
+        .associate { name -> name.removeSuffix(".wav") to context.assets.openFd("sounds/$name").use { pool.load(it, 1) } }
 
     fun play(name: String, volume: Float = 0.6f) {
         if (!settings.sound) return
