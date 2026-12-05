@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Túi xách" data-en="Handbag">
+  <path d="M180,664 Q206,600 232,664" fill="none" stroke="#5B4A70" stroke-width="5" data-layer="60"/>
+  <path d="M166,660 L246,660 L254,725 L158,725 Z" fill="#FF8FC7" stroke="#4A3B5C" stroke-width="4" data-layer="60"/>
+  <path d="M166,660 L246,660 L240,685 C220,695 192,695 172,685 Z" fill="#FF5C8A" stroke="#4A3B5C" stroke-width="3" data-layer="60"/>
+  <path d="M199.0,690.0 C199.0,686.1 202.1,683.0 206.0,683.0 C209.9,683.0 213.0,686.1 213.0,690.0 C213.0,693.9 209.9,697.0 206.0,697.0 C202.1,697.0 199.0,693.9 199.0,690.0 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="3" data-layer="60"/>
+</svg>

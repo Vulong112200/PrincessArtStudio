@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Micro vàng" data-en="Golden microphone">
+  <path d="M384,560 L400,560 L398,650 L386,650 Z" fill="#5B4A70" stroke="#4A3B5C" stroke-width="3" data-layer="60"/>
+  <path d="M368.0,545.0 C368.0,531.7 378.7,521.0 392.0,521.0 C405.3,521.0 416.0,531.7 416.0,545.0 C416.0,558.3 405.3,569.0 392.0,569.0 C378.7,569.0 368.0,558.3 368.0,545.0 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="4" data-layer="60"/>
+  <path d="M372,540 L412,540 M376,555 L408,555 M392,522 L392,568" fill="none" stroke="#C99A2E" stroke-width="2" data-layer="60"/>
+  <path d="M430.0,500.0 L432.6,506.4 L439.5,506.9 L434.3,511.4 L435.9,518.1 L430.0,514.5 L424.1,518.1 L425.7,511.4 L420.5,506.9 L427.4,506.4 Z" fill="#FFD84D" stroke="#4A3B5C" stroke-width="2" data-layer="90"/>
+</svg>

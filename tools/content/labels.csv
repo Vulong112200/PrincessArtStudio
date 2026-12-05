@@ -212,3 +212,32 @@ popstar,pinkheart,noto:1f496,sticker,Trái tim lấp lánh,Sparkling heart,,
 fruits,chili,noto:1f336,page+sticker,Quả ớt,Chili pepper,Ớt ăn rất cay.,Chili peppers taste very hot.
 princess,boots,noto:1f462,page+sticker,Đôi ủng,Boots,Đi ủng để lội nước mưa.,Wear boots to splash in puddles.
 happydays,yoyo,noto:1fa80,page+sticker,Con yo-yo,Yo-yo,Yo-yo lăn lên lăn xuống theo sợi dây.,A yo-yo rolls up and down its string.
+letters,a,letter:A|noto:1f34e,page,Chữ A · Quả táo,A is for Apple,Apple bắt đầu bằng chữ A.,Apple starts with A.
+letters,b,letter:B|noto:1f98b,page,Chữ B · Con bướm,B is for Butterfly,Butterfly bắt đầu bằng chữ B.,Butterfly starts with B.
+letters,c,letter:C|noto:1f431,page,Chữ C · Con mèo,C is for Cat,Cat bắt đầu bằng chữ C.,Cat starts with C.
+letters,d,letter:D|noto:1f436,page,Chữ D · Con chó,D is for Dog,Dog bắt đầu bằng chữ D.,Dog starts with D.
+letters,e,letter:E|noto:1f418,page,Chữ E · Con voi,E is for Elephant,Elephant bắt đầu bằng chữ E.,Elephant starts with E.
+letters,f,letter:F|noto:1f41f,page,Chữ F · Con cá,F is for Fish,Fish bắt đầu bằng chữ F.,Fish starts with F.
+letters,g,letter:G|noto:1f347,page,Chữ G · Chùm nho,G is for Grapes,Grapes bắt đầu bằng chữ G.,Grapes starts with G.
+letters,h,letter:H|noto:2764,page,Chữ H · Trái tim,H is for Heart,Heart bắt đầu bằng chữ H.,Heart starts with H.
+letters,i,letter:I|noto:1f366,page,Chữ I · Cây kem,I is for Ice cream,Ice cream bắt đầu bằng chữ I.,Ice cream starts with I.
+letters,l,letter:L|noto:1f981,page,Chữ L · Sư tử,L is for Lion,Lion bắt đầu bằng chữ L.,Lion starts with L.
+letters,m,letter:M|noto:1f319,page,Chữ M · Mặt trăng,M is for Moon,Moon bắt đầu bằng chữ M.,Moon starts with M.
+letters,o,letter:O|noto:1f419,page,Chữ O · Bạch tuộc,O is for Octopus,Octopus bắt đầu bằng chữ O.,Octopus starts with O.
+letters,p,letter:P|noto:1f437,page,Chữ P · Con heo,P is for Pig,Pig bắt đầu bằng chữ P.,Pig starts with P.
+letters,r,letter:R|noto:1f308,page,Chữ R · Cầu vồng,R is for Rainbow,Rainbow bắt đầu bằng chữ R.,Rainbow starts with R.
+letters,s,letter:S|noto:2b50,page,Chữ S · Ngôi sao,S is for Star,Star bắt đầu bằng chữ S.,Star starts with S.
+letters,t,letter:T|noto:1f42f,page,Chữ T · Con hổ,T is for Tiger,Tiger bắt đầu bằng chữ T.,Tiger starts with T.
+letters,u,letter:U|noto:1f984,page,Chữ U · Kỳ lân,U is for Unicorn,Unicorn bắt đầu bằng chữ U.,Unicorn starts with U.
+letters,w,letter:W|noto:1f433,page,Chữ W · Cá voi,W is for Whale,Whale bắt đầu bằng chữ W.,Whale starts with W.
+letters,z,letter:Z|noto:1f993,page,Chữ Z · Ngựa vằn,Z is for Zebra,Zebra bắt đầu bằng chữ Z.,Zebra starts with Z.
+letters,n1,letter:1|noto:1f31e|1,page,Số 1 · Một ông mặt trời,One sun,Bé đếm: một!,Let's count: one!
+letters,n2,letter:2|noto:1f98b|2,page,Số 2 · Hai con bướm,Two butterflies,"Bé đếm: một, hai!","Count: one, two!"
+letters,n3,letter:3|noto:1f34e|3,page,Số 3 · Ba quả táo,Three apples,"Bé đếm: một, hai, ba!","Count: one, two, three!"
+letters,n4,letter:4|noto:2b50|4,page,Số 4 · Bốn ngôi sao,Four stars,Bé đếm đến bốn nhé!,Count to four!
+letters,n5,letter:5|noto:1f41f|5,page,Số 5 · Năm con cá,Five fish,Bàn tay có năm ngón.,A hand has five fingers.
+letters,n6,letter:6|noto:1f353|6,page,Số 6 · Sáu quả dâu,Six strawberries,Bé đếm đến sáu nhé!,Count to six!
+letters,n7,letter:7|noto:1f338|7,page,Số 7 · Bảy bông hoa,Seven flowers,Một tuần có bảy ngày.,A week has seven days.
+letters,n8,letter:8|noto:2764|8,page,Số 8 · Tám trái tim,Eight hearts,Bạch tuộc có tám cái chân.,An octopus has eight arms.
+letters,n9,letter:9|noto:1f388|9,page,Số 9 · Chín quả bóng bay,Nine balloons,Bé đếm đến chín nhé!,Count to nine!
+letters,n10,letter:10|noto:1f34a|10,page,Số 10 · Mười quả cam,Ten oranges,Hai bàn tay có mười ngón.,Two hands have ten fingers.

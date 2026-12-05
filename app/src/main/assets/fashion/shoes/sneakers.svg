@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Giày thể thao" data-en="Sneakers" data-color="#7FD6FF">
+  <path d="M250,912 C246,890 262,882 276,886 L300,895 C306,905 304,915 300,920 L254,920 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M350,912 C354,890 338,882 324,886 L300,895 C294,905 296,915 300,920 L346,920 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M250,914 L302,914 L300,924 L252,924 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+  <path d="M350,914 L298,914 L300,924 L348,924 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+  <path d="M272.0,893.0 L273.9,897.5 L278.7,897.8 L275.0,901.0 L276.1,905.7 L272.0,903.1 L267.9,905.7 L269.0,901.0 L265.3,897.8 L270.1,897.5 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="40"/>
+  <path d="M328,893 L326.1,897.5 L321.3,897.8 L325,901 L323.9,905.7 L328,903.1 L332.1,905.7 L331,901 L334.7,897.8 L329.9,897.5 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="40"/>
+</svg>

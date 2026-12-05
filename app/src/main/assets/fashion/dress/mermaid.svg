@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Váy tiên cá" data-en="Mermaid dress" data-color="#4FC9C9">
+  <path d="M240,550 L360,550 C370,700 345,790 340,820 C390,860 420,900 430,925 C350,912 250,912 170,925 C180,900 210,860 260,820 C255,790 230,700 240,550 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M252,600 Q270,618 288,600" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M288,600 Q306,618 324,600" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M270,640 Q288,658 306,640" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M306,640 Q324,658 342,640" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M252,680 Q270,698 288,680" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M288,680 Q306,698 324,680" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M270,720 Q288,738 306,720" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M306,720 Q324,738 342,720" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M282,760 Q300,778 318,760" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M243,404 C275,428 325,428 357,404 L364,555 L236,555 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M248.0,432.0 C248.0,423.2 257.0,416.0 268.0,416.0 C279.0,416.0 288.0,423.2 288.0,432.0 C288.0,440.8 279.0,448.0 268.0,448.0 C257.0,448.0 248.0,440.8 248.0,432.0 Z" fill="#FFB3C6" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M352,432 C352,423.2 343,416 332,416 C321,416 312,423.2 312,432 C312,440.8 321,448 332,448 C343,448 352,440.8 352,432 Z" fill="#FFB3C6" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+</svg>

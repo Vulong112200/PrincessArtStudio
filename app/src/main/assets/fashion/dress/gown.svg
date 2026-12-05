@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Váy dạ hội" data-en="Ball gown" data-color="#FF8FC7">
+  <path d="M236,548 L364,548 C420,680 460,800 475,880 C380,905 220,905 125,880 C140,800 180,680 236,548 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M270,600 C250,700 230,800 215,893" fill="none" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M330,600 C350,700 370,800 385,893" fill="none" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M243,404 C275,428 325,428 357,404 L364,555 L236,555 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M234,545 L366,545 L368,568 L232,568 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M300,556 L272,540 L272,574 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M300,556 L328,540 L328,574 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M224.0,418.0 C224.0,405.8 235.6,396.0 250.0,396.0 C264.4,396.0 276.0,405.8 276.0,418.0 C276.0,430.2 264.4,440.0 250.0,440.0 C235.6,440.0 224.0,430.2 224.0,418.0 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M376,418 C376,405.8 364.4,396 350,396 C335.6,396 324,405.8 324,418 C324,430.2 335.6,440 350,440 C364.4,440 376,430.2 376,418 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+</svg>

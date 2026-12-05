@@ -155,6 +155,46 @@ def finish_page(line_a, labels, hints, owner=None):
     return line_img, remap[labels], new_hints, objs, centers
 
 
+LETTER_FONT = ROOT / "app" / "src" / "main" / "res" / "font" / "baloo2.ttf"
+LETTER_COLORS = ["#FF8FB8", "#C8B6FF", "#8FD3FF", "#98F5E1", "#FFD93D", "#FF9F43"]
+
+
+def letter_page(spec: str, seed: int) -> Image.Image | None:
+    """'letter:<glyph>|<src>[|<count>]' → big outlined glyph on the left, picture (or <count> copies) on the right."""
+    glyph, src, *count = spec.split("|")
+    n = int(count[0]) if count else 1
+    t = src_svg(src)
+    if t is None:
+        return None
+    w, h = SCENE_W, SCENE_H
+    if n == 1:
+        boxes = [(760, 230, 560)]
+    else:
+        cols = 2 if n <= 4 else 3 if n <= 9 else 4
+        rows = -(-n // cols)
+        cell = min(780 / cols, 860 / rows)
+        boxes = [(560 + (i % cols) * cell + cell * 0.08 + (780 - cols * cell) / 2,
+                  70 + (i // cols) * cell + cell * 0.08 + (860 - rows * cell) / 2, cell * 0.84) for i in range(n)]
+    pic = render(svg_doc("".join(nested(t, x, y, s) for x, y, s in boxes), w, h), w * 2, h * 2)
+    img = Image.new("RGBA", (w * 2, h * 2), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    size = 1500
+    f = ImageFont.truetype(str(LETTER_FONT), size)
+    try:
+        f.set_variation_by_axes([800])
+    except Exception:
+        pass
+    box_w = 1300 if n == 1 else 1000
+    l, tp, r, b = d.textbbox((0, 0), glyph, font=f)
+    k = min(box_w / (r - l), 1600 / (b - tp))
+    f = f.font_variant(size=int(size * k))
+    l, tp, r, b = d.textbbox((0, 0), glyph, font=f)
+    cx = (100 + box_w / 2)
+    d.text((cx - (r - l) / 2 - l, h - (b - tp) / 2 - tp), glyph, font=f,
+           fill=LETTER_COLORS[seed % len(LETTER_COLORS)], stroke_width=14, stroke_fill="#4A3B5C")
+    return Image.alpha_composite(img, pic)
+
+
 def build_page(row, force):
     theme, pid, src = row["theme"], row["id"], row["src"]
     out = ASSETS / "coloring" / theme / pid
@@ -184,6 +224,11 @@ def build_page(row, force):
             a = np.asarray(render(svg_doc(part, w, h), w, h))[..., 3] > 127
             owner_full[a] = i
         owner = owner_full
+    elif src.startswith("letter:"):
+        colored = letter_page(src[7:], len(pid))
+        if colored is None:
+            return None
+        w, h = SCENE_W, SCENE_H
     else:
         try:
             t = src_svg(src)

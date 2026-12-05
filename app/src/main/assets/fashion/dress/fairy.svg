@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Váy tiên" data-en="Fairy dress" data-color="#7FE0C0">
+  <path d="M236,548 L364,548 L420,790 L395,720 L365,790 L335,720 L300,790 L265,720 L235,790 L205,720 L180,790 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M395,760 Q405,710 395,670" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M300,760 Q310,710 300,670" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M205,760 Q215,710 205,670" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M243,404 C275,428 325,428 357,404 L364,555 L236,555 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M236,545 L364,545 L366,566 L234,566 Z" fill="#7CCB6A" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M250,412 C220,395 215,440 245,440 Z" fill="#B8F0D8" stroke="#4A3B5C" stroke-width="3" data-layer="58"/>
+  <path d="M350,412 C380,395 385,440 355,440 Z" fill="#B8F0D8" stroke="#4A3B5C" stroke-width="3" data-layer="58"/>
+</svg>

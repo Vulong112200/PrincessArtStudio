@@ -82,6 +82,7 @@ fun LessonScreen(nav: Nav, store: ArtworkStore, catalog: Catalog, s: Screen.Less
     var step by remember { mutableIntStateOf(if (s.artworkId != null) Int.MAX_VALUE else 1) }
     var color by remember { mutableStateOf(KidColors[6]) }
     var celebrate by remember { mutableIntStateOf(0) }
+    var awarded by remember { mutableStateOf(false) }
     val paper = remember { Paper("#FFFFFF", null) }
     val phase by rememberInfiniteTransition(label = "dash").animateFloat(0f, 60f, infiniteRepeatable(tween(900, easing = LinearEasing), RepeatMode.Restart), label = "p")
 
@@ -149,7 +150,7 @@ fun LessonScreen(nav: Nav, store: ArtworkStore, catalog: Catalog, s: Screen.Less
                     RoundButton(KidIcons.Undo, stringResource(R.string.undo), { surface?.undo() }, size = 56.dp)
                     RoundButton(KidIcons.Check, stringResource(R.string.save), {
                         celebrate++
-                        if (surface?.touched == true) services.settings.stars++
+                        if (surface?.touched == true && !awarded) { awarded = true; services.settings.stars++ }
                         AppScope.launch { save() }
                     }, size = 72.dp, color = Kid.Mint)
                 }

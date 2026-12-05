@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" data-vi="Ngôi nhà" data-en="House">
+  <path data-step="1" d="M560,480 L1040,480 L1040,860 L560,860 Z"/>
+  <path data-step="2" d="M510,505 L800,215 L1090,505"/>
+  <path data-step="3" d="M740,860 L740,680 L860,680 L860,860"/>
+  <path data-step="4" d="M600,540 L700,540 L700,630 L600,630 Z M650,540 L650,630 M600,585 L700,585 M900,540 L1000,540 L1000,630 L900,630 Z M950,540 L950,630 M900,585 L1000,585"/>
+</svg>

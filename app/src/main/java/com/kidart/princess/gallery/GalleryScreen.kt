@@ -59,7 +59,10 @@ private val Tabs = listOf(
 /** Where tapping a saved artwork takes her; null if its content is gone (skip it, never crash). */
 fun openTarget(a: Artwork, catalog: Catalog): Screen? = when (a.type) {
     "coloring" -> a["page"]?.takeIf { catalog.page(it) != null }?.let { Screen.Coloring(it, a.id) }
-    "drawing" -> a["lesson"]?.let { Screen.Lesson(it, a.id) } ?: Screen.Draw(a.id)
+    "drawing" -> when (val lesson = a["lesson"]) {
+        null -> Screen.Draw(a.id)
+        else -> if (catalog.lessons.any { it.id == lesson }) Screen.Lesson(lesson, a.id) else null
+    }
     "fashion" -> Screen.Fashion(a.id)
     else -> null
 }

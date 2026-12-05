@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Giày thủy tinh" data-en="Glass slippers" data-color="#CFEFFF">
+  <path d="M246.0,905.0 C246.0,897.3 258.5,891.0 274.0,891.0 C289.5,891.0 302.0,897.3 302.0,905.0 C302.0,912.7 289.5,919.0 274.0,919.0 C258.5,919.0 246.0,912.7 246.0,905.0 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M354,905 C354,897.3 341.5,891 326,891 C310.5,891 298,897.3 298,905 C298,912.7 310.5,919 326,919 C341.5,919 354,912.7 354,905 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M290,910 L298,910 L296,932 L290,932 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M310,910 L302,910 L304,932 L310,932 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M258,900 Q266,894 276,898" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="40"/>
+  <path d="M342,900 Q334,894 324,898" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="40"/>
+  <path d="M255.0,881.0 L257.4,886.7 L263.6,887.2 L258.9,891.3 L260.3,897.3 L255.0,894.0 L249.7,897.3 L251.1,891.3 L246.4,887.2 L252.6,886.7 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="90"/>
+  <path d="M345,881 L342.6,886.7 L336.4,887.2 L341.1,891.3 L339.7,897.3 L345,894 L350.3,897.3 L348.9,891.3 L353.6,887.2 L347.4,886.7 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="90"/>
+</svg>

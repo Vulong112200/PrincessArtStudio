@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" data-vi="Cây kem" data-en="Ice cream">
+  <path data-step="1" d="M680,520 L800,880 L920,520"/>
+  <path data-step="2" d="M660,520 C620,420 700,330 800,340 C900,330 980,420 940,520 Z"/>
+  <path data-step="3" d="M768,300 A32,32 0 1,1 832,300 A32,32 0 1,1 768,300 M800,268 Q820,220 855,205"/>
+</svg>

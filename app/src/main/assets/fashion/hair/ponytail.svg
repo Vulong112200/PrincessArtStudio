@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Tóc đuôi ngựa" data-en="Ponytail" data-color="#F2C75C">
+  <path d="M380,150 C470,140 505,260 475,380 C460,460 478,520 445,565 C432,480 400,420 410,330 C415,260 400,200 370,175 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="10"/>
+  <path d="M182,250 C172,330 190,380 215,395 L385,395 C410,380 428,330 418,250 C410,150 190,150 182,250 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="10"/>
+  <path d="M363.0,160.0 C363.0,144.5 372.8,132.0 385.0,132.0 C397.2,132.0 407.0,144.5 407.0,160.0 C407.0,175.5 397.2,188.0 385.0,188.0 C372.8,188.0 363.0,175.5 363.0,160.0 Z" fill="#FF7FB0" stroke="#4A3B5C" stroke-width="3" data-layer="72"/>
+  <path d="M176,262 C168,160 230,112 300,112 C370,112 432,160 424,262 C415,215 395,185 360,175 C330,215 270,235 205,232 C190,240 182,250 176,262 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="70"/>
+</svg>

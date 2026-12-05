@@ -139,6 +139,7 @@ fun FashionScreen(nav: Nav, store: ArtworkStore, catalog: Catalog, s: Screen.Fas
     var slot by remember { mutableStateOf(Slots.DRESS) }
     var blink by remember { mutableStateOf(false) }
     var celebrate by remember { mutableIntStateOf(0) }
+    var awarded by remember { mutableStateOf(false) }
     val bounce = remember { Animatable(1f) }
     val scope = rememberCoroutineScope()
 
@@ -206,7 +207,7 @@ fun FashionScreen(nav: Nav, store: ArtworkStore, catalog: Catalog, s: Screen.Fas
                         }
                         RoundButton(KidIcons.Check, stringResource(R.string.save), {
                             dirty = true
-                            services.settings.stars++
+                            if (!awarded) { awarded = true; services.settings.stars++ }
                             celebrate++
                             AppScope.launch { save() }
                         }, size = 64.dp, color = Kid.Mint)

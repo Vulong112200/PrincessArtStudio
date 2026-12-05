@@ -10,7 +10,7 @@
 | `DrawHistoryTest` | giới hạn 50, undo/redo, nướng thao tác cũ |
 | `ColoringEngineTest` | tô theo nhãn, undo, lưu/khôi phục fill |
 | `TracingTest` | tính độ phủ, số sao |
-| `FashionLayersTest` | sắp layer, tint, random outfit hợp lệ |
+| `FashionLayersTest` | mọi SVG thời trang parse được + có nhãn/layer, sắp layer ổn định, tint, lưu/mở outfit |
 | `ContentLintTest` | mọi tranh có nhãn VI/EN + level, `labels.png` khớp kích thước, sticker có nhãn, SVG parse được |
 
 Pipeline nội dung: mỗi lần build sinh contact sheet `build/content/sheet_<theme>.png` để duyệt bằng mắt.

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Cánh tiên" data-en="Fairy wings">
+  <path d="M290,430 C200,300 100,320 135,430 C155,490 240,480 290,460 Z" fill="#D9C8FFDD" stroke="#4A3B5C" stroke-width="4" data-layer="20"/>
+  <path d="M310,430 C400,300 500,320 465,430 C445,490 360,480 310,460 Z" fill="#D9C8FFDD" stroke="#4A3B5C" stroke-width="4" data-layer="20"/>
+  <path d="M290,470 C220,480 165,560 210,605 C250,625 282,560 295,490 Z" fill="#FFC8E8DD" stroke="#4A3B5C" stroke-width="4" data-layer="20"/>
+  <path d="M310,470 C380,480 435,560 390,605 C350,625 318,560 305,490 Z" fill="#FFC8E8DD" stroke="#4A3B5C" stroke-width="4" data-layer="20"/>
+  <path d="M260,430 C215,380 175,380 165,410" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="20"/>
+  <path d="M340,430 C385,380 425,380 435,410" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="20"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Ủng" data-en="Boots" data-color="#9B6B4A">
+  <path d="M258,800 L294,800 L296,900 C300,915 280,922 250,918 C244,905 254,900 258,895 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M342,800 L306,800 L304,900 C300,915 320,922 350,918 C356,905 346,900 342,895 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M256,800 L296,800 L296,822 L256,822 Z" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="40"/>
+  <path d="M344,800 L304,800 L304,822 L344,822 Z" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="40"/>
+</svg>
