@@ -364,6 +364,279 @@ item("background", "tet", "Phố Tết", "Tết street", 0, [
     B("M0,840 L600,840 L600,1000 L0,1000 Z", "#F2B880"),
 ])
 
+# ================================================================ more items (2026-12-06)
+def lay(paths, layer):
+    for p in paths:
+        p.layer = layer
+    return paths
+
+
+def dots(pts, r=6, c=WHITE, **kw):
+    return [P(ellipse(x, y, r), c, sw=2, **kw) for x, y in pts]
+
+
+SLEEVE_SHORT = "M246,404 C222,414 206,450 200,488 L244,494 C248,470 254,452 264,440 Z"
+SLEEVE_LONG = "M248,404 C222,414 206,456 194,588 L226,594 C232,520 248,470 264,440 Z"
+CUFF = "M192,578 L228,584 L226,600 L190,594 Z"
+PANTS = "M238,548 L362,548 L364,650 L348,882 L304,882 L300,668 L296,882 L252,882 L236,650 Z"
+SHORTS = "M238,548 L362,548 L368,705 L306,705 L300,668 L294,705 L232,705 Z"
+TEE = "M243,402 C275,418 325,418 357,402 L366,605 L234,605 Z"
+NECK = "M272,408 C285,424 315,424 328,408"
+RAINBOW = ["#FF6B6B", "#FFA94D", "#FFE066", "#8CE99A", "#74C0FC", "#B197FC"]
+
+# ---- hair
+item("hair", "bob", "Tóc ngắn", "Short bob", 10, [
+    T("M172,250 C164,150 230,108 300,108 C370,108 436,150 428,250 C434,300 430,350 418,385 "
+      "C390,396 210,396 182,385 C170,350 166,300 172,250 Z"),
+    T("M180,250 C170,150 230,112 300,112 C370,112 430,150 420,250 C412,222 402,206 386,200 "
+      "L214,200 C198,206 188,222 180,250 Z", 70),
+], "#2E2A3A")
+
+item("hair", "pigtails", "Tóc buộc hai bên", "Pigtails", 10, [
+    *both(T, "M196,196 C120,200 92,300 112,410 C122,465 140,500 160,525 C168,470 150,400 166,330 "
+             "C176,286 196,250 206,228 Z"),
+    *both(S, "M140,300 C126,360 132,420 146,470", sw=3),
+    T(CAP), *both(P, ellipse(194, 214, 15, 19), "#FF7FB0", 72, sw=3),
+    T(FRINGE, 70),
+], "#7B4A2E")
+
+item("hair", "topknot", "Tóc búi cao", "Top bun", 10, [
+    T(ellipse(300, 88, 62, 50)), S("M262,84 Q300,56 338,84", sw=3), S("M270,108 Q300,88 330,108", sw=3),
+    T(CAP), T(SWEPT, 70), *lay(flower(360, 132, 10, "#FFB3C6", "#FFD84D"), 72),
+], "#FF8FC7")
+
+wavy = "M300,130 C240,128 186,160 178,240"
+y = 240
+for i in range(8):
+    x = 152 if i % 2 == 0 else 170
+    wavy += f" Q{x - 24},{y + 25} {x},{y + 50}"
+    y += 50
+wavy += " C200,662 260,652 300,642 Z"
+item("hair", "wavy", "Tóc lượn sóng", "Wavy hair", 10, [
+    *both(T, wavy), *both(S, "M200,420 Q180,470 200,520 Q220,570 200,620", sw=3),
+    T(FRINGE, 70),
+], "#F2C75C")
+
+# ---- outfits (tinted part = the main color the child can change)
+def frilly(cx, cy, rx, ry, n=28):
+    pts = [(cx + rx * (1 if k % 2 == 0 else 0.86) * math.cos(2 * math.pi * k / n),
+            cy + ry * (1 if k % 2 == 0 else 0.86) * math.sin(2 * math.pi * k / n)) for k in range(n)]
+    return "M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + " Z"
+
+
+item("dress", "tutu", "Váy múa ba lê", "Ballet tutu", 50, [
+    T(BODICE), S(frilly(300, 612, 142, 52)), T(frilly(300, 594, 122, 40, 24)),
+    P("M238,548 L362,548 L363,566 L237,566 Z", WHITE, sw=3),
+    *[P(star(x, y, 7), WHITE, sw=2) for x, y in ((230, 600), (300, 612), (370, 600), (265, 580), (335, 580))],
+    *puffs(r=(18, 14)),
+], "#FFB3D9")
+
+item("dress", "wedding", "Váy cưới", "Wedding dress", 50, [
+    T("M236,548 L364,548 C440,670 490,800 500,900 C390,925 210,925 100,900 C110,800 160,670 236,548 Z"),
+    *[S(" ".join([f"M{300 - w},{y}"] + [f"Q{300 - w + (k + 0.5) * 2 * w / 6:.0f},{y + 22} {300 - w + (k + 1) * 2 * w / 6:.0f},{y}"
+                                         for k in range(6)]), sw=3)
+      for y, w in ((680, 112), (790, 160))],
+    T(BODICE), P("M262,412 C280,440 300,428 300,428 C300,428 320,440 338,412", None, sw=3),
+    *dots(((270, 460), (300, 470), (330, 460), (285, 500), (315, 500), (300, 530)), r=5),
+    *puffs(r=(30, 24)),
+], "#FFF8F0")
+
+bands = []
+for i, c in enumerate(RAINBOW):
+    y0, y1 = 548 + i * 46, 548 + (i + 1) * 46
+    w0, w1 = 64 + (y0 - 548) * 0.55, 64 + (y1 - 548) * 0.55
+    bands.append(P(f"M{300 - w0:.0f},{y0} L{300 + w0:.0f},{y0} L{300 + w1:.0f},{y1} L{300 - w1:.0f},{y1} Z", c, sw=3))
+item("dress", "rainbow", "Váy cầu vồng", "Rainbow dress", 50, [
+    *bands, T(BODICE), *puffs(r=(22, 18)), P(heart(300, 480, 16), "#FF6B6B", sw=3),
+], "#FFFFFF")
+
+item("dress", "teeskirt", "Áo thun và chân váy", "T-shirt and skirt", 50, [
+    P(TEE, WHITE), P(NECK, None, sw=3), P(heart(300, 486, 22), PINK, sw=3),
+    *both(P, SLEEVE_SHORT, WHITE, 58),
+    T("M234,585 L366,585 L405,730 L195,730 Z"),
+    *[S(f"M{x0},600 L{x1},728", sw=3) for x0, x1 in ((266, 246), (300, 300), (334, 354))],
+    T("M232,578 L368,578 L368,600 L232,600 Z"),
+], "#FF8FC7")
+
+item("dress", "overalls", "Quần yếm", "Overalls", 50, [
+    P(TEE, "#FFF3B0"), *[P(f"M248,{y} L352,{y}", None, stroke="#FFB84D", sw=6) for y in (440, 470)],
+    *both(P, SLEEVE_SHORT, "#FFF3B0", 58),
+    T(SHORTS), T("M266,470 L334,470 L336,560 L264,560 Z"),
+    *both(T, "M248,410 L262,404 L282,472 L268,472 Z"),
+    *both(P, ellipse(274, 480, 6), GOLD, sw=2),
+    S("M284,500 L316,500 L316,528 L284,528 Z", sw=3),
+], "#5FA8F0")
+
+item("dress", "sport", "Đồ thể thao", "Sportswear", 50, [
+    S(SHORTS), *both(P, "M236,612 L244,612 L246,702 L236,702 Z", WHITE, sw=2),
+    T(TEE), P(NECK, None, sw=3), P(star(300, 492, 26), WHITE, sw=3),
+    *both(T, SLEEVE_SHORT, 58), *both(P, "M201,476 L245,482 L244,494 L200,488 Z", WHITE, 58, sw=2),
+], "#7FD6FF")
+
+item("dress", "pajamas", "Đồ ngủ", "Pajamas", 50, [
+    T(PANTS), *both(S, "M254,858 L298,858 L298,882 L252,882 Z", sw=3),
+    T(TEE), P(NECK, None, sw=3),
+    P("M318,452 C298,456 290,490 312,506 C290,510 276,488 282,470 C288,456 304,450 318,452 Z", "#FFE066", sw=3),
+    *dots(((262, 450), (340, 520), (270, 560), (320, 580), (275, 650), (328, 690), (276, 760), (324, 800), (272, 830), (330, 620))),
+    *both(T, SLEEVE_LONG, 58), *both(S, CUFF, 58, sw=3),
+], "#B9A3F5")
+
+item("dress", "swimsuit", "Đồ bơi", "Swimsuit", 50, [
+    T("M246,410 C270,428 330,428 354,410 L364,560 L364,656 C334,660 316,680 300,688 C284,680 266,660 236,656 L236,560 Z"),
+    S("M232,560 Q249,600 266,566 Q283,600 300,566 Q317,600 334,566 Q351,600 368,560 L364,548 L236,548 Z"),
+    *dots(((270, 470), (330, 470), (300, 510), (265, 625), (335, 625), (300, 645))),
+], "#FF7F9F")
+
+item("dress", "coat", "Áo khoác mùa đông", "Winter coat", 50, [
+    P(PANTS, "#5B4A70", 49),
+    T("M243,402 C275,414 325,414 357,402 L382,720 L218,720 Z"), S("M300,430 L300,705", sw=3),
+    P("M212,704 Q230,724 248,704 Q266,724 284,704 Q300,724 316,704 Q334,724 352,704 Q370,724 388,704 "
+      "L392,740 Q374,756 356,740 Q338,756 320,740 Q300,756 280,740 Q262,756 244,740 Q226,756 208,740 Z", WHITE, sw=3),
+    P("M238,398 C270,430 330,430 362,398 L366,424 C330,456 270,456 234,424 Z", WHITE, sw=3),
+    *both(P, ellipse(284, 500, 7), GOLD, sw=2), *both(P, ellipse(284, 580, 7), GOLD, sw=2),
+    *both(T, SLEEVE_LONG, 58), *both(P, CUFF, WHITE, 58, sw=3),
+], "#E8435F")
+
+item("dress", "doctor", "Áo bác sĩ", "Doctor's coat", 50, [
+    P(PANTS, "#5FA8F0", 49), P("M268,404 L300,456 L332,404 Z", "#7FD6FF", sw=3),
+    *both(T, "M243,402 L270,404 L300,456 L300,780 L230,780 Z"),
+    *both(S, "M243,402 L270,404 L292,470 L262,476 Z", sw=3),
+    P("M316,520 L352,520 L352,556 L316,556 Z", WHITE, sw=3),
+    P("M330,526 L338,526 L338,534 L346,534 L346,542 L338,542 L338,550 L330,550 L330,542 L322,542 L322,534 L330,534 Z",
+      "#E8434F", sw=2),
+    *dots(((290, 520), (290, 600), (290, 680)), r=5),
+    *both(T, SLEEVE_LONG, 58),
+], "#F4F7FF")
+
+# ---- shoes
+item("shoes", "sandals", "Dép xăng-đan", "Sandals", 40, [
+    *both(T, ellipse(274, 914, 28, 8)),
+    *both(T, "M252,904 C262,888 286,888 296,904 L292,911 C284,898 264,898 256,911 Z"),
+    *both(P, ellipse(274, 893, 6), "#FFFFFF", sw=2),
+], "#FFB84D")
+item("shoes", "ballet", "Giày múa ba lê", "Ballet shoes", 40, [
+    *both(P, "M262,898 L290,868 M288,898 L260,868 M262,866 L288,842", None, stroke="#FF8FB8", sw=4),
+    *both(T, ellipse(274, 906, 26, 14)), *both(P, heart(274, 900, 5), "#FF8FB8", sw=2),
+], "#FFC8DD")
+item("shoes", "bunny", "Dép thỏ", "Bunny slippers", 40, [
+    *both(T, ellipse(262, 882, 7, 17)), *both(T, ellipse(286, 882, 7, 17)),
+    *both(P, ellipse(262, 884, 3, 10), "#FFB3C6", stroke=None), *both(P, ellipse(286, 884, 3, 10), "#FFB3C6", stroke=None),
+    *both(T, ellipse(274, 905, 32, 17)),
+    *both(P, ellipse(265, 902, 3), OL, stroke=None), *both(P, ellipse(283, 902, 3), OL, stroke=None),
+    *both(P, ellipse(274, 910, 4, 3), "#FF8FB8", stroke=None),
+], "#F4F0FF")
+item("shoes", "skates", "Giày patin", "Roller skates", 40, [
+    *both(T, "M256,850 L292,850 L298,914 L250,914 C246,890 250,870 256,850 Z"),
+    *both(P, "M262,866 L286,866 M262,882 L288,882", None, stroke=WHITE, sw=4),
+    *both(P, "M246,912 L302,912 L302,920 L246,920 Z", "#D9DCE8", sw=3),
+    *both(P, ellipse(258, 928, 8), "#FFD84D", sw=3), *both(P, ellipse(290, 928, 8), "#FFD84D", sw=3),
+], "#B57BFF")
+
+# ---- accessories
+fc = []
+for i, a in enumerate(range(200, 341, 20)):
+    r = math.radians(a)
+    x, y = 300 + 136 * math.cos(r), 258 + 130 * math.sin(r)
+    fc += [P(ellipse(x + 16 * math.cos(r + 1.6), y + 16 * math.sin(r + 1.6), 9, 6), "#7CCB6A", sw=2)]
+    fc += flower(round(x), round(y), 10, ("#FF8FC7", "#FFD84D", "#B57BFF", "#7FA8FF")[i % 4], "#FFF3B0")
+item("accessory", "flowercrown", "Vòng hoa", "Flower crown", 80, fc)
+item("accessory", "sunhat", "Mũ rộng vành", "Sun hat", 80, [
+    P(ellipse(300, 150, 186, 32), "#F5D58A"), P("M214,152 C214,60 386,60 386,152 Z", "#F5D58A"),
+    P("M216,126 C260,116 340,116 384,126 L386,146 C340,138 260,138 214,146 Z", PINK, sw=3),
+    *flower(372, 132, 10, WHITE, "#FFD84D"),
+])
+item("accessory", "catears", "Bờm tai mèo", "Cat ears", 75, [
+    *both(P, "M198,172 L206,76 L264,128 Z", "#2E2A3A"), *both(P, "M212,152 L216,104 L246,130 Z", "#FFB3C6", sw=2),
+    P("M188,200 C196,120 404,120 412,200", None, stroke="#2E2A3A", sw=10),
+])
+item("accessory", "bouquet", "Bó hoa", "Bouquet", 60, [
+    *[P(ellipse(x, y, 10, 6), "#7CCB6A", sw=2) for x, y in ((168, 590), (238, 586))],
+    *[p for x, y, c in ((180, 560, "#FF8FC7"), (222, 556, "#FFD84D"), (201, 534, "#B57BFF"), (200, 576, "#FF6B6B"))
+      for p in flower(x, y, 12, c, "#FFF3B0")],
+    P("M172,588 L236,588 L212,660 L196,660 Z", "#FFF3B0"),
+    P("M190,612 Q204,626 218,612 L206,628 Z", PINK, sw=2),
+])
+item("accessory", "umbrella", "Cái ô", "Umbrella", 60, [
+    P("M392,604 L392,110", None, stroke="#5B4A70", sw=7),
+    P("M392,604 C392,644 358,644 358,614", None, stroke="#5B4A70", sw=7),
+    P("M262,120 C268,20 516,20 522,120 Q489,100 457,120 Q424,100 392,120 Q359,100 327,120 Q294,100 262,120 Z", "#7FA8FF", 85),
+    P("M392,30 Q348,60 327,120 M392,30 Q436,60 457,120", None, 85, sw=3),
+    P(ellipse(392, 26, 7), GOLD, 85, sw=2),
+])
+item("accessory", "teddy", "Gấu bông", "Teddy bear", 52, [
+    *[P(ellipse(x, 584, 11), "#C68B59") for x in (156, 200)],
+    P(ellipse(178, 668, 36, 42), "#C68B59"), P(ellipse(178, 676, 18, 20), "#F5E1C8", sw=3),
+    P(ellipse(178, 610, 30), "#C68B59"), P(ellipse(178, 622, 13, 10), "#F5E1C8", sw=3),
+    *[P(ellipse(x, 604, 3.5), OL, stroke=None) for x in (167, 189)], P(ellipse(178, 617, 4, 3), OL, stroke=None),
+    P(heart(178, 676, 8), PINK, sw=2),
+])
+item("accessory", "balloon", "Bóng bay", "Balloon", 60, [
+    P("M392,604 C420,520 380,430 448,350", None, stroke="#5B4A70", sw=3),
+    P(ellipse(450, 290, 48, 58), PINK, 85), P("M442,352 L458,352 L450,340 Z", PINK, 85, sw=3),
+    P(ellipse(432, 266, 9, 15), "#FFFFFFAA", 85, stroke=None),
+])
+item("accessory", "scarf", "Khăn quàng", "Scarf", 65, [
+    P("M318,420 L340,418 L354,520 L326,524 Z", "#E8434F"),
+    P("M326,524 L354,520 L356,532 L328,536 Z", WHITE, sw=3),
+    P("M262,394 C285,410 315,410 338,394 L346,420 C315,434 285,434 254,420 Z", "#E8434F"),
+    P("M268,414 L276,402 M300,420 L300,408 M332,414 L324,402", None, stroke=WHITE, sw=4),
+])
+item("accessory", "veil", "Khăn voan cô dâu", "Bridal veil", 5, [
+    P("M220,150 C120,300 90,600 80,880 C220,910 380,910 520,880 C510,600 480,300 380,150 Z", "#FFE8F3AA",
+      stroke="#D7B8E8", sw=4),
+    *[P(f"M{x},{y} Q{x + 10},{y + 14} {x + 20},{y}", None, stroke="#D7B8E8", sw=3) for x, y in ((110, 860), (200, 880), (380, 880), (470, 860))],
+    *lay(flower(300, 124, 9, WHITE, "#FFD3E8") + flower(256, 134, 7, WHITE, "#FFD3E8") + flower(344, 134, 7, WHITE, "#FFD3E8"), 80),
+])
+item("accessory", "stethoscope", "Ống nghe", "Stethoscope", 65, [
+    P("M262,400 C268,424 332,424 338,400", None, stroke="#5B4A70", sw=6),
+    P("M266,420 C250,460 256,510 290,524 C322,534 342,504 336,474", None, stroke="#5B4A70", sw=6),
+    P(ellipse(336, 466, 14), "#D9DCE8", sw=3),
+])
+
+# ---- places
+item("background", "beach", "Bãi biển", "Beach", 0, [
+    B(FULL, "#BFE9FF"), B(ellipse(480, 120, 50), "#FFE066"), *cloud(50, 160),
+    B("M0,560 L600,560 L600,790 L0,790 Z", "#4FB8E0"),
+    *[B(f"M{x},{y} Q{x + 20},{y - 12} {x + 40},{y}", None, stroke=WHITE, sw=4)
+      for x, y in ((40, 620), (180, 690), (380, 640), (500, 730), (260, 600), (90, 740))],
+    B("M420,540 L476,540 L464,558 L432,558 Z", "#E8434F"), B("M446,538 L446,466 L478,534 Z", WHITE),
+    B("M0,770 C200,745 400,780 600,755 L600,1000 L0,1000 Z", "#F8E2A8"),
+    B(star(90, 900, 28), "#FF9F6B", stroke="#E07A45", sw=3),
+    B(ellipse(510, 925, 26, 20), "#FFC8DD", stroke="#E89AB8", sw=3),
+])
+tree = lambda x, y: [B(f"M{x - 8},{y} L{x + 8},{y} L{x + 8},{y + 26} L{x - 8},{y + 26} Z", "#8B5E3C"),
+                     B(f"M{x - 48},{y} L{x + 48},{y} L{x},{y - 90} Z", "#4FA37A"),
+                     B(f"M{x - 36},{y - 50} L{x + 36},{y - 50} L{x},{y - 130} Z", "#5DB88A")]
+item("background", "snow", "Trời tuyết", "Snowy day", 0, [
+    B(FULL, "#CFE3F7"), *tree(80, 740), *tree(170, 700), *tree(540, 690),
+    B("M0,760 C150,720 300,760 600,730 L600,1000 L0,1000 Z", WHITE, stroke="#B8C6DD", sw=3),
+    B(ellipse(500, 850, 46), WHITE, stroke="#B8C6DD", sw=3), B(ellipse(500, 780, 34), WHITE, stroke="#B8C6DD", sw=3),
+    *[B(ellipse(x, 772, 4), OL) for x in (488, 512)], B("M500,782 L528,788 L500,794 Z", "#FF9F43"),
+    B("M470,806 C490,818 510,818 530,806 L532,816 C510,830 490,830 468,816 Z", "#E8434F"),
+    *[B(ellipse(x, y, r), WHITE) for x, y, r in ((60, 80, 6), (160, 200, 5), (280, 60, 7), (390, 150, 5), (520, 90, 6),
+                                               (100, 380, 5), (470, 330, 7), (300, 260, 4), (40, 560, 6), (560, 480, 5))],
+])
+item("background", "rainbow", "Cầu vồng", "Rainbow", 0, [
+    B(FULL, "#DDF3FF"),
+    *[B(f"M{300 - r},660 C{300 - r},{660 - 1.33 * r:.0f} {300 + r},{660 - 1.33 * r:.0f} {300 + r},660", None, stroke=c, sw=30)
+      for r, c in zip(range(270, 100, -29), RAINBOW)],
+    B("M0,700 C200,660 400,690 600,670 L600,1000 L0,1000 Z", "#A6E3A1"),
+    *cloud(-10, 650, 1.1), *cloud(460, 650, 1.1),
+    *[p for x, y, c in ((80, 880, "#FF8FC7"), (520, 900, "#FFD84D"), (300, 960, "#B57BFF")) for p in flower(x, y, 14, c, "#FFF3B0")],
+])
+item("background", "bedroom", "Phòng ngủ", "Bedroom", 0, [
+    B(FULL, "#FFE9F2"), *[B(f"M{x},0 L{x + 30},0 L{x + 30},780 L{x},780 Z", "#FFDDEB") for x in range(0, 600, 60)],
+    B("M380,120 L540,120 L540,320 L380,320 Z", "#2C3470", stroke=WHITE, sw=12),
+    B("M460,120 L460,320 M380,220 L540,220", None, stroke=WHITE, sw=8),
+    B(ellipse(420, 170, 20), "#FFF2A8"), B(star(505, 270, 12), "#FFE066"),
+    B("M0,780 L600,780 L600,1000 L0,1000 Z", "#E8C9A8"),
+    *[B(f"M0,{y} L600,{y}", None, stroke="#D4B08C", sw=3) for y in (840, 910, 970)],
+    B("M10,620 C10,540 170,540 170,620 L170,800 L10,800 Z", "#B57BFF"),
+    B("M10,700 L250,700 L250,800 L10,800 Z", "#FF8FC7"), B(ellipse(70, 690, 50, 22), WHITE, stroke="#E6E9F5", sw=3),
+    B(ellipse(300, 920, 200, 46), "#C7A7F2"),
+])
+
+
 # ---------------------------------------------------------------- write
 def write():
     index = []
@@ -417,10 +690,20 @@ def preview():
              ("night", "ponytail", "fairy", "sneakers", ["wings", "wand"]),
              ("tet", "long", "aodai", "heels", []),
              ("castle", "curly", "princess", "heels", ["crown", "wand"]),
-             ("night", "braid", "star", "sneakers", ["wings"])]
-    sheet = Image.new("RGBA", (300 * 4, 500 * 2), "white")
+             ("night", "braid", "star", "sneakers", ["wings"]),
+             ("stage", "topknot", "tutu", "ballet", ["bouquet"]),
+             ("castle", "wavy", "wedding", "glass", ["veil", "flowercrown", "bouquet"]),
+             ("rainbow", "pigtails", "rainbow", "sandals", ["balloon"]),
+             ("garden", "bob", "teeskirt", "skates", ["catears", "teddy"]),
+             ("beach", "ponytail", "swimsuit", "sandals", ["sunhat"]),
+             ("snow", "long", "coat", "boots", ["scarf"]),
+             ("bedroom", "buns", "pajamas", "bunny", ["teddy"]),
+             ("garden", "pigtails", "overalls", "sneakers", ["umbrella"]),
+             ("castle", "bob", "doctor", "sneakers", ["stethoscope"]),
+             ("beach", "curly", "sport", "skates", ["glasses"])]
+    sheet = Image.new("RGBA", (300 * 6, 500 * 3), "white")
     for i, look in enumerate(looks):
-        sheet.paste(outfit(*look), ((i % 4) * 300, (i // 4) * 500))
+        sheet.paste(outfit(*look), ((i % 6) * 300, (i // 6) * 500))
     out = ROOT / "build/content/fashion.png"
     out.parent.mkdir(parents=True, exist_ok=True)
     sheet.save(out)

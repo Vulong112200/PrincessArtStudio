@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Áo thun và chân váy" data-en="T-shirt and skirt" data-color="#FF8FC7">
+  <path d="M243,402 C275,418 325,418 357,402 L366,605 L234,605 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="4" data-layer="50"/>
+  <path d="M272,408 C285,424 315,424 328,408" fill="none" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M300,505.8 C271.4,488.2 280.2,466.2 300,478.3 C319.8,466.2 328.6,488.2 300,505.8 Z" fill="#FF5C8A" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M246,404 C222,414 206,450 200,488 L244,494 C248,470 254,452 264,440 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="4" data-layer="58"/>
+  <path d="M354,404 C378,414 394,450 400,488 L356,494 C352,470 346,452 336,440 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="4" data-layer="58"/>
+  <path d="M234,585 L366,585 L405,730 L195,730 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M266,600 L246,728" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M300,600 L300,728" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M334,600 L354,728" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M232,578 L368,578 L368,600 L232,600 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+</svg>

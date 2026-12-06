@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Bóng bay" data-en="Balloon">
+  <path d="M392,604 C420,520 380,430 448,350" fill="none" stroke="#5B4A70" stroke-width="3" data-layer="60"/>
+  <path d="M402.0,290.0 C402.0,258.0 423.5,232.0 450.0,232.0 C476.5,232.0 498.0,258.0 498.0,290.0 C498.0,322.0 476.5,348.0 450.0,348.0 C423.5,348.0 402.0,322.0 402.0,290.0 Z" fill="#FF5C8A" stroke="#4A3B5C" stroke-width="4" data-layer="85"/>
+  <path d="M442,352 L458,352 L450,340 Z" fill="#FF5C8A" stroke="#4A3B5C" stroke-width="3" data-layer="85"/>
+  <path d="M423.0,266.0 C423.0,257.7 427.0,251.0 432.0,251.0 C437.0,251.0 441.0,257.7 441.0,266.0 C441.0,274.3 437.0,281.0 432.0,281.0 C427.0,281.0 423.0,274.3 423.0,266.0 Z" fill="#FFFFFFAA" data-layer="85"/>
+</svg>

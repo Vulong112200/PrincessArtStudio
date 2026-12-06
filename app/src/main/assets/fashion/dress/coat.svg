@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Áo khoác mùa đông" data-en="Winter coat" data-color="#E8435F">
+  <path d="M238,548 L362,548 L364,650 L348,882 L304,882 L300,668 L296,882 L252,882 L236,650 Z" fill="#5B4A70" stroke="#4A3B5C" stroke-width="4" data-layer="49"/>
+  <path d="M243,402 C275,414 325,414 357,402 L382,720 L218,720 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M300,430 L300,705" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M212,704 Q230,724 248,704 Q266,724 284,704 Q300,724 316,704 Q334,724 352,704 Q370,724 388,704 L392,740 Q374,756 356,740 Q338,756 320,740 Q300,756 280,740 Q262,756 244,740 Q226,756 208,740 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M238,398 C270,430 330,430 362,398 L366,424 C330,456 270,456 234,424 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M277.0,500.0 C277.0,496.1 280.1,493.0 284.0,493.0 C287.9,493.0 291.0,496.1 291.0,500.0 C291.0,503.9 287.9,507.0 284.0,507.0 C280.1,507.0 277.0,503.9 277.0,500.0 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M323,500 C323,496.1 319.9,493 316,493 C312.1,493 309,496.1 309,500 C309,503.9 312.1,507 316,507 C319.9,507 323,503.9 323,500 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M277.0,580.0 C277.0,576.1 280.1,573.0 284.0,573.0 C287.9,573.0 291.0,576.1 291.0,580.0 C291.0,583.9 287.9,587.0 284.0,587.0 C280.1,587.0 277.0,583.9 277.0,580.0 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M323,580 C323,576.1 319.9,573 316,573 C312.1,573 309,576.1 309,580 C309,583.9 312.1,587 316,587 C319.9,587 323,583.9 323,580 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M248,404 C222,414 206,456 194,588 L226,594 C232,520 248,470 264,440 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M352,404 C378,414 394,456 406,588 L374,594 C368,520 352,470 336,440 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M192,578 L228,584 L226,600 L190,594 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="58"/>
+  <path d="M408,578 L372,584 L374,600 L410,594 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="58"/>
+</svg>

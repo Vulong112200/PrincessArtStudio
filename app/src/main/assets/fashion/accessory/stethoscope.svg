@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Ống nghe" data-en="Stethoscope">
+  <path d="M262,400 C268,424 332,424 338,400" fill="none" stroke="#5B4A70" stroke-width="6" data-layer="65"/>
+  <path d="M266,420 C250,460 256,510 290,524 C322,534 342,504 336,474" fill="none" stroke="#5B4A70" stroke-width="6" data-layer="65"/>
+  <path d="M322.0,466.0 C322.0,458.3 328.3,452.0 336.0,452.0 C343.7,452.0 350.0,458.3 350.0,466.0 C350.0,473.7 343.7,480.0 336.0,480.0 C328.3,480.0 322.0,473.7 322.0,466.0 Z" fill="#D9DCE8" stroke="#4A3B5C" stroke-width="3" data-layer="65"/>
+</svg>

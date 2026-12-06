@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Đồ ngủ" data-en="Pajamas" data-color="#B9A3F5">
+  <path d="M238,548 L362,548 L364,650 L348,882 L304,882 L300,668 L296,882 L252,882 L236,650 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M254,858 L298,858 L298,882 L252,882 Z" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M346,858 L302,858 L302,882 L348,882 Z" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+  <path d="M243,402 C275,418 325,418 357,402 L366,605 L234,605 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M272,408 C285,424 315,424 328,408" fill="none" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M318,452 C298,456 290,490 312,506 C290,510 276,488 282,470 C288,456 304,450 318,452 Z" fill="#FFE066" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M256.0,450.0 C256.0,446.7 258.7,444.0 262.0,444.0 C265.3,444.0 268.0,446.7 268.0,450.0 C268.0,453.3 265.3,456.0 262.0,456.0 C258.7,456.0 256.0,453.3 256.0,450.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M334.0,520.0 C334.0,516.7 336.7,514.0 340.0,514.0 C343.3,514.0 346.0,516.7 346.0,520.0 C346.0,523.3 343.3,526.0 340.0,526.0 C336.7,526.0 334.0,523.3 334.0,520.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M264.0,560.0 C264.0,556.7 266.7,554.0 270.0,554.0 C273.3,554.0 276.0,556.7 276.0,560.0 C276.0,563.3 273.3,566.0 270.0,566.0 C266.7,566.0 264.0,563.3 264.0,560.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M314.0,580.0 C314.0,576.7 316.7,574.0 320.0,574.0 C323.3,574.0 326.0,576.7 326.0,580.0 C326.0,583.3 323.3,586.0 320.0,586.0 C316.7,586.0 314.0,583.3 314.0,580.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M269.0,650.0 C269.0,646.7 271.7,644.0 275.0,644.0 C278.3,644.0 281.0,646.7 281.0,650.0 C281.0,653.3 278.3,656.0 275.0,656.0 C271.7,656.0 269.0,653.3 269.0,650.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M322.0,690.0 C322.0,686.7 324.7,684.0 328.0,684.0 C331.3,684.0 334.0,686.7 334.0,690.0 C334.0,693.3 331.3,696.0 328.0,696.0 C324.7,696.0 322.0,693.3 322.0,690.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M270.0,760.0 C270.0,756.7 272.7,754.0 276.0,754.0 C279.3,754.0 282.0,756.7 282.0,760.0 C282.0,763.3 279.3,766.0 276.0,766.0 C272.7,766.0 270.0,763.3 270.0,760.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M318.0,800.0 C318.0,796.7 320.7,794.0 324.0,794.0 C327.3,794.0 330.0,796.7 330.0,800.0 C330.0,803.3 327.3,806.0 324.0,806.0 C320.7,806.0 318.0,803.3 318.0,800.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M266.0,830.0 C266.0,826.7 268.7,824.0 272.0,824.0 C275.3,824.0 278.0,826.7 278.0,830.0 C278.0,833.3 275.3,836.0 272.0,836.0 C268.7,836.0 266.0,833.3 266.0,830.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M324.0,620.0 C324.0,616.7 326.7,614.0 330.0,614.0 C333.3,614.0 336.0,616.7 336.0,620.0 C336.0,623.3 333.3,626.0 330.0,626.0 C326.7,626.0 324.0,623.3 324.0,620.0 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M248,404 C222,414 206,456 194,588 L226,594 C232,520 248,470 264,440 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M352,404 C378,414 394,456 406,588 L374,594 C368,520 352,470 336,440 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M192,578 L228,584 L226,600 L190,594 Z" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="58"/>
+  <path d="M408,578 L372,584 L374,600 L410,594 Z" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="58"/>
+</svg>

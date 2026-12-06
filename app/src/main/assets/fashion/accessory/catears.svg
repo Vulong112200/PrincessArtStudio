@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Bờm tai mèo" data-en="Cat ears">
+  <path d="M198,172 L206,76 L264,128 Z" fill="#2E2A3A" stroke="#4A3B5C" stroke-width="4" data-layer="75"/>
+  <path d="M402,172 L394,76 L336,128 Z" fill="#2E2A3A" stroke="#4A3B5C" stroke-width="4" data-layer="75"/>
+  <path d="M212,152 L216,104 L246,130 Z" fill="#FFB3C6" stroke="#4A3B5C" stroke-width="2" data-layer="75"/>
+  <path d="M388,152 L384,104 L354,130 Z" fill="#FFB3C6" stroke="#4A3B5C" stroke-width="2" data-layer="75"/>
+  <path d="M188,200 C196,120 404,120 412,200" fill="none" stroke="#2E2A3A" stroke-width="10" data-layer="75"/>
+</svg>

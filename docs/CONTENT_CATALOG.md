@@ -341,8 +341,8 @@ Lâu đài · Castle, Xứ sở kỳ lân · Unicorn land, Sân khấu · Stage,
 
 ## Fashion items
 
-- hair: long, braid, buns, ponytail, curly
-- dress: gown, star, flower, stage, fairy, mermaid, aodai, princess
-- shoes: flats, glass, boots, sneakers, heels
-- accessory: crown, bow, mic, wand, necklace, wings, purse, glasses
-- background: castle, garden, stage, night, sea, tet
+- hair: long, braid, buns, ponytail, curly, bob, pigtails, topknot, wavy
+- dress: gown, star, flower, stage, fairy, mermaid, aodai, princess, tutu, wedding, rainbow, teeskirt, overalls, sport, pajamas, swimsuit, coat, doctor
+- shoes: flats, glass, boots, sneakers, heels, sandals, ballet, bunny, skates
+- accessory: crown, bow, mic, wand, necklace, wings, purse, glasses, flowercrown, sunhat, catears, bouquet, umbrella, teddy, balloon, scarf, veil, stethoscope
+- background: castle, garden, stage, night, sea, tet, beach, snow, rainbow, bedroom

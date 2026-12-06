@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Giày múa ba lê" data-en="Ballet shoes" data-color="#FFC8DD">
+  <path d="M262,898 L290,868 M288,898 L260,868 M262,866 L288,842" fill="none" stroke="#FF8FB8" stroke-width="4" data-layer="40"/>
+  <path d="M338,898 L310,868 M312,898 L340,868 M338,866 L312,842" fill="none" stroke="#FF8FB8" stroke-width="4" data-layer="40"/>
+  <path d="M248.0,906.0 C248.0,898.3 259.6,892.0 274.0,892.0 C288.4,892.0 300.0,898.3 300.0,906.0 C300.0,913.7 288.4,920.0 274.0,920.0 C259.6,920.0 248.0,913.7 248.0,906.0 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M352,906 C352,898.3 340.4,892 326,892 C311.6,892 300,898.3 300,906 C300,913.7 311.6,920 326,920 C340.4,920 352,913.7 352,906 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M274,904.5 C267.5,900.5 269.5,895.5 274,898.25 C278.5,895.5 280.5,900.5 274,904.5 Z" fill="#FF8FB8" stroke="#4A3B5C" stroke-width="2" data-layer="40"/>
+  <path d="M326,904.5 C332.5,900.5 330.5,895.5 326,898.25 C321.5,895.5 319.5,900.5 326,904.5 Z" fill="#FF8FB8" stroke="#4A3B5C" stroke-width="2" data-layer="40"/>
+</svg>

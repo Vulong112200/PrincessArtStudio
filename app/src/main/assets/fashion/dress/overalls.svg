@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Quần yếm" data-en="Overalls" data-color="#5FA8F0">
+  <path d="M243,402 C275,418 325,418 357,402 L366,605 L234,605 Z" fill="#FFF3B0" stroke="#4A3B5C" stroke-width="4" data-layer="50"/>
+  <path d="M248,440 L352,440" fill="none" stroke="#FFB84D" stroke-width="6" data-layer="50"/>
+  <path d="M248,470 L352,470" fill="none" stroke="#FFB84D" stroke-width="6" data-layer="50"/>
+  <path d="M246,404 C222,414 206,450 200,488 L244,494 C248,470 254,452 264,440 Z" fill="#FFF3B0" stroke="#4A3B5C" stroke-width="4" data-layer="58"/>
+  <path d="M354,404 C378,414 394,450 400,488 L356,494 C352,470 346,452 336,440 Z" fill="#FFF3B0" stroke="#4A3B5C" stroke-width="4" data-layer="58"/>
+  <path d="M238,548 L362,548 L368,705 L306,705 L300,668 L294,705 L232,705 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M266,470 L334,470 L336,560 L264,560 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M248,410 L262,404 L282,472 L268,472 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M352,410 L338,404 L318,472 L332,472 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M268.0,480.0 C268.0,476.7 270.7,474.0 274.0,474.0 C277.3,474.0 280.0,476.7 280.0,480.0 C280.0,483.3 277.3,486.0 274.0,486.0 C270.7,486.0 268.0,483.3 268.0,480.0 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M332,480 C332,476.7 329.3,474 326,474 C322.7,474 320,476.7 320,480 C320,483.3 322.7,486 326,486 C329.3,486 332,483.3 332,480 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M284,500 L316,500 L316,528 L284,528 Z" fill="#999999" stroke="#4A3B5C" stroke-width="3" class="tint-shade" data-layer="50"/>
+</svg>

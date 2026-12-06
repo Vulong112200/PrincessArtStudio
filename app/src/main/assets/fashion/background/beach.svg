@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Bãi biển" data-en="Beach">
+  <path d="M0,0 L600,0 L600,1000 L0,1000 Z" fill="#BFE9FF" data-layer="0"/>
+  <path d="M430.0,120.0 C430.0,92.4 452.4,70.0 480.0,70.0 C507.6,70.0 530.0,92.4 530.0,120.0 C530.0,147.6 507.6,170.0 480.0,170.0 C452.4,170.0 430.0,147.6 430.0,120.0 Z" fill="#FFE066" data-layer="0"/>
+  <path d="M10.0,160.0 C10.0,137.9 27.9,120.0 50.0,120.0 C72.1,120.0 90.0,137.9 90.0,160.0 C90.0,182.1 72.1,200.0 50.0,200.0 C27.9,200.0 10.0,182.1 10.0,160.0 Z" fill="#FFFFFF" data-layer="0"/>
+  <path d="M45.0,145.0 C45.0,120.1 65.1,100.0 90.0,100.0 C114.9,100.0 135.0,120.1 135.0,145.0 C135.0,169.9 114.9,190.0 90.0,190.0 C65.1,190.0 45.0,169.9 45.0,145.0 Z" fill="#FFFFFF" data-layer="0"/>
+  <path d="M97.0,160.0 C97.0,139.0 114.0,122.0 135.0,122.0 C156.0,122.0 173.0,139.0 173.0,160.0 C173.0,181.0 156.0,198.0 135.0,198.0 C114.0,198.0 97.0,181.0 97.0,160.0 Z" fill="#FFFFFF" data-layer="0"/>
+  <path d="M0,560 L600,560 L600,790 L0,790 Z" fill="#4FB8E0" data-layer="0"/>
+  <path d="M40,620 Q60,608 80,620" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="0"/>
+  <path d="M180,690 Q200,678 220,690" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="0"/>
+  <path d="M380,640 Q400,628 420,640" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="0"/>
+  <path d="M500,730 Q520,718 540,730" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="0"/>
+  <path d="M260,600 Q280,588 300,600" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="0"/>
+  <path d="M90,740 Q110,728 130,740" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="0"/>
+  <path d="M420,540 L476,540 L464,558 L432,558 Z" fill="#E8434F" data-layer="0"/>
+  <path d="M446,538 L446,466 L478,534 Z" fill="#FFFFFF" data-layer="0"/>
+  <path d="M0,770 C200,745 400,780 600,755 L600,1000 L0,1000 Z" fill="#F8E2A8" data-layer="0"/>
+  <path d="M90.0,872.0 L97.4,889.8 L116.6,891.3 L102.0,903.9 L106.5,922.7 L90.0,912.6 L73.5,922.7 L78.0,903.9 L63.4,891.3 L82.6,889.8 Z" fill="#FF9F6B" stroke="#E07A45" stroke-width="3" data-layer="0"/>
+  <path d="M484.0,925.0 C484.0,914.0 495.6,905.0 510.0,905.0 C524.4,905.0 536.0,914.0 536.0,925.0 C536.0,936.0 524.4,945.0 510.0,945.0 C495.6,945.0 484.0,936.0 484.0,925.0 Z" fill="#FFC8DD" stroke="#E89AB8" stroke-width="3" data-layer="0"/>
+</svg>

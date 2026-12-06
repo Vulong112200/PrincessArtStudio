@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Cái ô" data-en="Umbrella">
+  <path d="M392,604 L392,110" fill="none" stroke="#5B4A70" stroke-width="7" data-layer="60"/>
+  <path d="M392,604 C392,644 358,644 358,614" fill="none" stroke="#5B4A70" stroke-width="7" data-layer="60"/>
+  <path d="M262,120 C268,20 516,20 522,120 Q489,100 457,120 Q424,100 392,120 Q359,100 327,120 Q294,100 262,120 Z" fill="#7FA8FF" stroke="#4A3B5C" stroke-width="4" data-layer="85"/>
+  <path d="M392,30 Q348,60 327,120 M392,30 Q436,60 457,120" fill="none" stroke="#4A3B5C" stroke-width="3" data-layer="85"/>
+  <path d="M385.0,26.0 C385.0,22.1 388.1,19.0 392.0,19.0 C395.9,19.0 399.0,22.1 399.0,26.0 C399.0,29.9 395.9,33.0 392.0,33.0 C388.1,33.0 385.0,29.9 385.0,26.0 Z" fill="#FFC94D" stroke="#4A3B5C" stroke-width="2" data-layer="85"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Đồ thể thao" data-en="Sportswear" data-color="#7FD6FF">
+  <path d="M238,548 L362,548 L368,705 L306,705 L300,668 L294,705 L232,705 Z" fill="#999999" stroke="#4A3B5C" stroke-width="4" class="tint-shade" data-layer="50"/>
+  <path d="M236,612 L244,612 L246,702 L236,702 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M364,612 L356,612 L354,702 L364,702 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="50"/>
+  <path d="M243,402 C275,418 325,418 357,402 L366,605 L234,605 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M272,408 C285,424 315,424 328,408" fill="none" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M300.0,466.0 L306.9,482.5 L324.7,484.0 L311.1,495.6 L315.3,513.0 L300.0,503.7 L284.7,513.0 L288.9,495.6 L275.3,484.0 L293.1,482.5 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M246,404 C222,414 206,450 200,488 L244,494 C248,470 254,452 264,440 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M354,404 C378,414 394,450 400,488 L356,494 C352,470 346,452 336,440 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M201,476 L245,482 L244,494 L200,488 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="58"/>
+  <path d="M399,476 L355,482 L356,494 L400,488 Z" fill="#FFFFFF" stroke="#4A3B5C" stroke-width="2" data-layer="58"/>
+</svg>

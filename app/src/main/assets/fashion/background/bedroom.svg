@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Phòng ngủ" data-en="Bedroom">
+  <path d="M0,0 L600,0 L600,1000 L0,1000 Z" fill="#FFE9F2" data-layer="0"/>
+  <path d="M0,0 L30,0 L30,780 L0,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M60,0 L90,0 L90,780 L60,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M120,0 L150,0 L150,780 L120,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M180,0 L210,0 L210,780 L180,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M240,0 L270,0 L270,780 L240,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M300,0 L330,0 L330,780 L300,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M360,0 L390,0 L390,780 L360,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M420,0 L450,0 L450,780 L420,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M480,0 L510,0 L510,780 L480,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M540,0 L570,0 L570,780 L540,780 Z" fill="#FFDDEB" data-layer="0"/>
+  <path d="M380,120 L540,120 L540,320 L380,320 Z" fill="#2C3470" stroke="#FFFFFF" stroke-width="12" data-layer="0"/>
+  <path d="M460,120 L460,320 M380,220 L540,220" fill="none" stroke="#FFFFFF" stroke-width="8" data-layer="0"/>
+  <path d="M400.0,170.0 C400.0,159.0 409.0,150.0 420.0,150.0 C431.0,150.0 440.0,159.0 440.0,170.0 C440.0,181.0 431.0,190.0 420.0,190.0 C409.0,190.0 400.0,181.0 400.0,170.0 Z" fill="#FFF2A8" data-layer="0"/>
+  <path d="M505.0,258.0 L508.2,265.6 L516.4,266.3 L510.1,271.7 L512.1,279.7 L505.0,275.4 L497.9,279.7 L499.9,271.7 L493.6,266.3 L501.8,265.6 Z" fill="#FFE066" data-layer="0"/>
+  <path d="M0,780 L600,780 L600,1000 L0,1000 Z" fill="#E8C9A8" data-layer="0"/>
+  <path d="M0,840 L600,840" fill="none" stroke="#D4B08C" stroke-width="3" data-layer="0"/>
+  <path d="M0,910 L600,910" fill="none" stroke="#D4B08C" stroke-width="3" data-layer="0"/>
+  <path d="M0,970 L600,970" fill="none" stroke="#D4B08C" stroke-width="3" data-layer="0"/>
+  <path d="M10,620 C10,540 170,540 170,620 L170,800 L10,800 Z" fill="#B57BFF" data-layer="0"/>
+  <path d="M10,700 L250,700 L250,800 L10,800 Z" fill="#FF8FC7" data-layer="0"/>
+  <path d="M20.0,690.0 C20.0,677.8 42.4,668.0 70.0,668.0 C97.6,668.0 120.0,677.8 120.0,690.0 C120.0,702.2 97.6,712.0 70.0,712.0 C42.4,712.0 20.0,702.2 20.0,690.0 Z" fill="#FFFFFF" stroke="#E6E9F5" stroke-width="3" data-layer="0"/>
+  <path d="M100.0,920.0 C100.0,894.6 189.5,874.0 300.0,874.0 C410.5,874.0 500.0,894.6 500.0,920.0 C500.0,945.4 410.5,966.0 300.0,966.0 C189.5,966.0 100.0,945.4 100.0,920.0 Z" fill="#C7A7F2" data-layer="0"/>
+</svg>

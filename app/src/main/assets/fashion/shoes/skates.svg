@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Giày patin" data-en="Roller skates" data-color="#B57BFF">
+  <path d="M256,850 L292,850 L298,914 L250,914 C246,890 250,870 256,850 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M344,850 L308,850 L302,914 L350,914 C354,890 350,870 344,850 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="40"/>
+  <path d="M262,866 L286,866 M262,882 L288,882" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="40"/>
+  <path d="M338,866 L314,866 M338,882 L312,882" fill="none" stroke="#FFFFFF" stroke-width="4" data-layer="40"/>
+  <path d="M246,912 L302,912 L302,920 L246,920 Z" fill="#D9DCE8" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+  <path d="M354,912 L298,912 L298,920 L354,920 Z" fill="#D9DCE8" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+  <path d="M250.0,928.0 C250.0,923.6 253.6,920.0 258.0,920.0 C262.4,920.0 266.0,923.6 266.0,928.0 C266.0,932.4 262.4,936.0 258.0,936.0 C253.6,936.0 250.0,932.4 250.0,928.0 Z" fill="#FFD84D" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+  <path d="M350,928 C350,923.6 346.4,920 342,920 C337.6,920 334,923.6 334,928 C334,932.4 337.6,936 342,936 C346.4,936 350,932.4 350,928 Z" fill="#FFD84D" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+  <path d="M282.0,928.0 C282.0,923.6 285.6,920.0 290.0,920.0 C294.4,920.0 298.0,923.6 298.0,928.0 C298.0,932.4 294.4,936.0 290.0,936.0 C285.6,936.0 282.0,932.4 282.0,928.0 Z" fill="#FFD84D" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+  <path d="M318,928 C318,923.6 314.4,920 310,920 C305.6,920 302,923.6 302,928 C302,932.4 305.6,936 310,936 C314.4,936 318,932.4 318,928 Z" fill="#FFD84D" stroke="#4A3B5C" stroke-width="3" data-layer="40"/>
+</svg>

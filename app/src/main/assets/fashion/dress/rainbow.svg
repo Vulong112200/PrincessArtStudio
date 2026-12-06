@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" data-vi="Váy cầu vồng" data-en="Rainbow dress" data-color="#FFFFFF">
+  <path d="M236,548 L364,548 L389,594 L211,594 Z" fill="#FF6B6B" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M211,594 L389,594 L415,640 L185,640 Z" fill="#FFA94D" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M185,640 L415,640 L440,686 L160,686 Z" fill="#FFE066" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M160,686 L440,686 L465,732 L135,732 Z" fill="#8CE99A" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M135,732 L465,732 L490,778 L110,778 Z" fill="#74C0FC" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M110,778 L490,778 L516,824 L84,824 Z" fill="#B197FC" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+  <path d="M243,404 C275,428 325,428 357,404 L364,555 L236,555 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="50"/>
+  <path d="M228.0,418.0 C228.0,408.1 237.8,400.0 250.0,400.0 C262.2,400.0 272.0,408.1 272.0,418.0 C272.0,427.9 262.2,436.0 250.0,436.0 C237.8,436.0 228.0,427.9 228.0,418.0 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M372,418 C372,408.1 362.2,400 350,400 C337.8,400 328,408.1 328,418 C328,427.9 337.8,436 350,436 C362.2,436 372,427.9 372,418 Z" fill="#CCCCCC" stroke="#4A3B5C" stroke-width="4" class="tint" data-layer="58"/>
+  <path d="M300,494.4 C279.2,481.6 285.6,465.6 300,474.4 C314.4,465.6 320.8,481.6 300,494.4 Z" fill="#FF6B6B" stroke="#4A3B5C" stroke-width="3" data-layer="50"/>
+</svg>

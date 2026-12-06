@@ -21,6 +21,12 @@ Mỗi milestone: build + `testDebugUnitTest` + cập nhật bảng này + commit
 - 2026-12-05: M0–M7 xong phần code: build + unit test xanh trên máy dev. **Chưa chạy trên Tab A11 / emulator** (📱).
   Thay đổi so với kế hoạch: âm thanh tự tổng hợp (WAV, `tools/content/sounds.py`) thay cho Kenney; phụ kiện thời trang chọn nhiều món;
   phần thưởng chỉ đếm sao (không khóa nội dung với bé 4 tuổi).
+- 2026-12-06: Thử trên Tab A7 (3GB): Vẽ tự do & Học vẽ crash ngay khi mở. Nguyên nhân: `onDispose` của
+  `DisposableEffect(surface)` đọc lại state `surface` (đã là surface mới) → recycle bitmap đang hiển thị.
+  Sửa: chụp `val sf = surface` đầu effect (DrawScreen, LessonScreen). Đã build + unit test + **thử trên Tab A7 (SM-T500)**: vẽ, sticker, giấy nền,
+  undo/redo, tẩy, lưu, Home→quay lại, học vẽ (Con mèo), mở lại từ Bộ sưu tập — không crash, native heap ~67 MB.
+- 2026-12-06: Thời trang thêm đồ (`tools/content/fashion.py`): tóc 5→9, trang phục 8→18 (có quần, đồ nghề nghiệp),
+  giày 5→9, phụ kiện 8→18, khung cảnh 6→10. Không đổi code app. Đã build + test + thử trên Tab A7.
 
 ## Việc tiếp theo
 1. Cài lên Tab A11, chạy checklist [TESTING.md](TESTING.md) §3, ghi số đo §4.
