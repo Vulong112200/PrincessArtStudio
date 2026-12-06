@@ -93,11 +93,12 @@ fun LessonScreen(nav: Nav, store: ArtworkStore, catalog: Catalog, s: Screen.Less
     }
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     DisposableEffect(surface) {
+        val sf = surface // capture this effect's key (see DrawScreen)
         val obs = LifecycleEventObserver { _, e -> if (e == Lifecycle.Event.ON_STOP) AppScope.launch { save() } }
         lifecycle.addObserver(obs)
         onDispose {
             lifecycle.removeObserver(obs)
-            surface?.let { sf -> AppScope.launch { save(); sf.release() } }
+            if (sf != null) AppScope.launch { save(); sf.release() }
         }
     }
 

@@ -139,11 +139,13 @@ fun DrawScreen(nav: Nav, store: ArtworkStore, catalog: Catalog, s: Screen.Draw) 
 
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     DisposableEffect(surface) {
+        // Capture this effect's key: reading `surface` inside onDispose would return the NEW surface
+        // when it switches null -> loaded, and release (recycle) the bitmap that is about to be drawn.
+        val sf = surface
         val obs = LifecycleEventObserver { _, e -> if (e == Lifecycle.Event.ON_STOP) AppScope.launch { save() } }
         lifecycle.addObserver(obs)
         onDispose {
             lifecycle.removeObserver(obs)
-            val sf = surface
             if (sf != null) AppScope.launch { save(); sf.release() }
         }
     }
