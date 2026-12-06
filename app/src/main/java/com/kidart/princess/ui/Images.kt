@@ -53,7 +53,8 @@ object ImageCache {
 fun rememberImage(key: String?, maxPx: Int = 512): ImageBitmap? {
     val context = LocalContext.current
     val img by produceState<ImageBitmap?>(ImageCache.get(key ?: "")?.asImageBitmap(), key) {
-        if (key != null && value == null) value = withContext(Dispatchers.IO) { ImageCache.load(context, key, maxPx)?.asImageBitmap() }
+        // Always reassign: when key changes, value still holds the previous key's image.
+        value = key?.let { k -> ImageCache.get(k)?.asImageBitmap() ?: withContext(Dispatchers.IO) { ImageCache.load(context, k, maxPx)?.asImageBitmap() } }
     }
     return img
 }
