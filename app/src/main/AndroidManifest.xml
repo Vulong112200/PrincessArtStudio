@@ -8,6 +8,11 @@
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/Theme.Princess">
+        <!-- Android 16 ignores screenOrientation on tablets (sw >= 600dp) for targetSdk 36 apps.
+             The UI is designed for landscape only, so keep the lock (opt-out valid while targetSdk = 36). -->
+        <property
+            android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY"
+            android:value="true" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
